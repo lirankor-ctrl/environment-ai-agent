@@ -1,5 +1,58 @@
 [
   {
+    "title": "בגלל זיהום האוויר: 75 כלי רכב הורדו מהכביש",
+    "url": "https://www.kipa.co.il/%D7%97%D7%93%D7%A9%D7%95%D7%AA/1236255-0/",
+    "source": "כיפה (Google News)",
+    "publishedAt": "2026-11-12T20:04:42.000Z",
+    "summary": "בגלל זיהום האוויר: 75 כלי רכב הורדו מהכביש  כיפה",
+    "query": "זיהום סביבתי ישראל",
+    "matchedKeywords": [],
+    "categories": [
+      "קיימות"
+    ],
+    "importance": "High",
+    "relevanceTier": "secondary",
+    "fetchedAt": "2026-11-15T11:48:42.891Z",
+    "imageUrl": "https://www.kipa.co.il/userFiles/post_u344819_6af61b17e94fe_1794513687.jpg",
+    "imageSource": "og:image"
+  },
+  {
+    "title": "שריפות ומפגעי עשן וריח: צו מינהלי לתחנת מעבר פסולת בניין באזור בית שמש",
+    "url": "https://infospot.co.il/n/fire_waste_site",
+    "source": "Infospot",
+    "publishedAt": "2026-11-11T00:00:00.000Z",
+    "summary": "אחרי שפרצו במקום 2 שריפות בשבועיים, המשרד להגנ\"ס הורה למפעילי האתר לכבות את מוקדי הבעירה, לפנות את הפסולת ליעדים מורשים ולהגיש תחקיר",
+    "matchedKeywords": [
+      "פסולת",
+      "תחנת מעבר",
+      "פסולת בניין"
+    ],
+    "categories": [
+      "ניהול פסולת"
+    ],
+    "importance": "High",
+    "relevanceTier": "strong",
+    "fetchedAt": "2026-11-15T11:48:43.470Z",
+    "imageUrl": "https://infospot.co.il/Content/UserFiles/Upload/333344444.png",
+    "imageSource": "article-img"
+  },
+  {
+    "title": "מגמת הפחתת הפליטות מכלי רכב כבד ממשיכה. 20% מהרכבים הם בעלי הנעה חלופית",
+    "url": "https://infospot.co.il/n/heavy_duty_vehicle_emissions_decline",
+    "source": "Infospot",
+    "publishedAt": "2026-11-09T00:00:00.000Z",
+    "summary": "זיהום האוויר מ-54 ציי הרכב כבד הגדולים, המייצגים כרבע מכלי הרכב הכבדים בישראל, ממשיך להצטמצם, ובמקביל גדל שיעור כלי הרכב בהנעה חלופית. עם זאת, המעבר למשאיות מאופסות פליטה עדיין לא עומד ביעדים שנקבעו",
+    "matchedKeywords": [],
+    "categories": [
+      "קיימות"
+    ],
+    "importance": "High",
+    "relevanceTier": "secondary",
+    "fetchedAt": "2026-11-15T11:48:43.471Z",
+    "imageUrl": "https://infospot.co.il/Content/UserFiles/Upload/333344444.png",
+    "imageSource": "article-img"
+  },
+  {
     "title": "אגף הביטחון במזכרת בתיה מסכם פעילות: קנסות והורדת משאית מהכביש בעקבות השלכת פסולת, ואיתור שוהה בלתי חוקי באתר בנייה",
     "url": "https://www.be106.net/280/164225",
     "source": "BE106 (Google News)",
@@ -84,72 +137,22 @@
     "imageSource": "article-img"
   },
   {
-    "title": "אחרי שנתיים: עדיין לא התקבלה החלטה בתיק הפלילי נגד ורידיס",
-    "url": "https://www.globes.co.il/news/article.aspx?did",
-    "source": "גלובס (Google News)",
-    "publishedAt": "2026-10-14T03:18:17.000Z",
-    "summary": "אחרי שנתיים: עדיין לא התקבלה החלטה בתיק הפלילי נגד ורידיס  גלובס",
-    "query": "ורידיס פסולת",
+    "title": "אתר \"ברק\" לפסולת בניין ליד ג'למה ייפתח בסוף נובמבר וישרת את חיפה ורשויות המפרץ",
+    "url": "https://hkn.co.il/archives/213800",
+    "source": "HKN חיפה והקריות (Google News)",
+    "publishedAt": "2026-11-10T13:43:00.000Z",
+    "summary": "אתר \"ברק\" לפסולת בניין ליד ג'למה ייפתח בסוף נובמבר וישרת את חיפה ורשויות המפרץ  HKN חיפה והקריות",
+    "query": "פסולת בניין ישראל",
     "matchedKeywords": [
-      "ורידיס"
-    ],
-    "categories": [
-      "חברות סביבה ישראליות"
-    ],
-    "importance": "High",
-    "relevanceTier": "strong",
-    "fetchedAt": "2026-10-18T08:40:45.489Z",
-    "imageUrl": "https://res.cloudinary.com/globes/image/upload/v1756206910/Digital/icons/Globes-logo.2018830T165821_zn5v5c.png",
-    "imageSource": "og:image"
-  },
-  {
-    "title": "זיהום אוויר חריג בחיפה: ריכוז הבנזן בצ'ק פוסט זינק ב־28%",
-    "url": "https://www.israelhayom.co.il/news/environment/article/21605969",
-    "source": "היום (Google News)",
-    "publishedAt": "2026-10-12T09:29:20.000Z",
-    "summary": "זיהום אוויר חריג בחיפה: ריכוז הבנזן בצ'ק פוסט זינק ב־28%  היום",
-    "query": "זיהום סביבתי ישראל",
-    "matchedKeywords": [],
-    "categories": [
-      "קיימות"
-    ],
-    "importance": "High",
-    "relevanceTier": "secondary",
-    "fetchedAt": "2026-10-18T08:40:45.489Z"
-  },
-  {
-    "title": "משבר הפסולת בישראל • טיפול במפגע שריפת פסולת – 110 ראשי רשויות דורשים תוכנית חירום לאומית - חי פה",
-    "url": "https://haipo.co.il/item/649356",
-    "source": "חדשות חיפה (Google News)",
-    "publishedAt": "2026-10-11T10:28:18.000Z",
-    "summary": "משבר הפסולת בישראל • טיפול במפגע שריפת פסולת – 110 ראשי רשויות דורשים תוכנית חירום לאומית  חי פה - חדשות חיפה",
-    "query": "מיחזור פסולת ישראל",
-    "matchedKeywords": [
-      "פסולת"
+      "פסולת",
+      "פסולת בניין"
     ],
     "categories": [
       "ניהול פסולת"
     ],
-    "importance": "High",
+    "importance": "Medium",
     "relevanceTier": "strong",
-    "fetchedAt": "2026-10-11T10:39:52.874Z"
-  },
-  {
-    "title": "אלפי טונות של פסולת: המחיר הסביבתי של הבחירות לכנסת",
-    "url": "https://www.bhol.co.il/news/1741288",
-    "source": "בחדרי חרדים (Google News)",
-    "publishedAt": "2026-10-10T16:22:00.000Z",
-    "summary": "אלפי טונות של פסולת: המחיר הסביבתי של הבחירות לכנסת  בחדרי חרדים",
-    "query": "טיפול בפסולת ישראל",
-    "matchedKeywords": [
-      "פסולת"
-    ],
-    "categories": [
-      "ניהול פסולת"
-    ],
-    "importance": "High",
-    "relevanceTier": "strong",
-    "fetchedAt": "2026-10-11T10:39:52.875Z"
+    "fetchedAt": "2026-11-15T11:48:42.891Z"
   },
   {
     "title": "איך יראו בעתיד היערות בישראל?",
@@ -200,6 +203,118 @@
     "fetchedAt": "2026-11-01T11:05:41.947Z"
   },
   {
+    "title": "אילת ממחזרת, אבל הטמנת הפסולת ממשיכה לגדול",
+    "url": "https://yomyom.net/article.asp?id",
+    "source": "יום יום באילת (Google News)",
+    "publishedAt": "2026-11-12T15:44:00.000Z",
+    "summary": "אילת ממחזרת, אבל הטמנת הפסולת ממשיכה לגדול  יום יום באילת",
+    "query": "הטמנה פסולת ישראל",
+    "matchedKeywords": [
+      "פסולת"
+    ],
+    "categories": [
+      "ניהול פסולת"
+    ],
+    "importance": "Low",
+    "relevanceTier": "strong",
+    "fetchedAt": "2026-11-15T11:48:42.891Z"
+  },
+  {
+    "title": "כשתחרות בין חברות פוגשת את הסביבה: מתי כדאי לאפשר להן לשתף פעולה?",
+    "url": "https://www.haaretz.co.il/blogs/roibetlevi/2026-11-12/ty-article/000001a1-bad2-d146-ada9-faffaa650000",
+    "source": "הארץ (Google News)",
+    "publishedAt": "2026-11-12T08:00:00.000Z",
+    "summary": "כשתחרות בין חברות פוגשת את הסביבה: מתי כדאי לאפשר להן לשתף פעולה?  הארץ",
+    "query": "פסולת פלסטיק ישראל",
+    "matchedKeywords": [],
+    "categories": [
+      "קיימות"
+    ],
+    "importance": "Low",
+    "relevanceTier": "weak",
+    "fetchedAt": "2026-11-15T11:48:42.891Z"
+  },
+  {
+    "title": "קבוצת גדות מרחיבה את פעילות המיחזור בישראל",
+    "url": "https://www.port2port.co.il/article/%D7%AA%D7%A2%D7%A9%D7%99%D7%94-%D7%95%D7%A1%D7%97%D7%A8/%D7%AA%D7%A2%D7%A9%D7%99%D7%99%D7%94/%D7%A7%D7%91%D7%95%D7%A6%D7%AA-%D7%92%D7%93%D7%95%D7%AA-%D7%9E%D7%A8%D7%97%D7%99%D7%91%D7%94-%D7%90%D7%AA-%D7%A4%D7%A2%D7%99%D7%9C%D7%95%D7%AA-%D7%94%D7%9E%D7%99%D7%97%D7%96%D7%95%D7%A8-%D7%91%D7%99%D7%A9%D7%A8%D7%90%D7%9C/",
+    "source": "PORT2PORT (Google News)",
+    "publishedAt": "2026-11-12T07:16:01.000Z",
+    "summary": "קבוצת גדות מרחיבה את פעילות המיחזור בישראל  PORT2PORT",
+    "query": "מיחזור פסולת ישראל",
+    "matchedKeywords": [
+      "מיחזור"
+    ],
+    "categories": [
+      "מחזור"
+    ],
+    "importance": "Low",
+    "relevanceTier": "strong",
+    "fetchedAt": "2026-11-15T11:48:42.891Z"
+  },
+  {
+    "title": "נתוני הלמ\"ס: רק 9.4% מהפסולת באשדוד מועברת למיחזור ולהשבה - הרבה מתחת לממוצע הארצי",
+    "url": "https://ashdodnet.com/mobile/%D7%97%D7%93%D7%A9%D7%95%D7%AA-%D7%90%D7%A9%D7%93%D7%95%D7%93/%D7%A0%D7%AA%D7%95%D7%A0%D7%99-%D7%94%D7%9C%D7%9E-%D7%A1-%D7%A8%D7%A7-9-4-%D7%9E%D7%94%D7%A4%D7%A1%D7%95%D7%9C%D7%AA-%D7%91%D7%90%D7%A9%D7%93%D7%95%D7%93-%D7%9E%D7%95%D7%A2%D7%91%D7%A8%D7%AA-%D7%9C%D7%9E%D7%99%D7%97%D7%96%D7%95%D7%A8-%D7%95%D7%9C%D7%94%D7%A9%D7%91%D7%94-%D7%94%D7%A8%D7%91%D7%94-%D7%9E%D7%AA%D7%97%D7%AA-%D7%9C%D7%9E%D7%9E%D7%95%D7%A6%D7%A2-%D7%94%D7%90%D7%A8%D7%A6%D7%99-811282",
+    "source": "אשדוד נט (Google News)",
+    "publishedAt": "2026-11-12T06:37:39.000Z",
+    "summary": "נתוני הלמ\"ס: רק 9.4% מהפסולת באשדוד מועברת למיחזור ולהשבה - הרבה מתחת לממוצע הארצי  אשדוד נט",
+    "query": "מיחזור פסולת ישראל",
+    "matchedKeywords": [
+      "מיחזור",
+      "פסולת"
+    ],
+    "categories": [
+      "מחזור",
+      "ניהול פסולת"
+    ],
+    "importance": "Low",
+    "relevanceTier": "strong",
+    "fetchedAt": "2026-11-15T11:48:42.891Z"
+  },
+  {
+    "title": "בים: ישראל, יוון וקפריסין מתרגלות אסון סביבתי",
+    "url": "https://www.emess.co.il/radio/1960066",
+    "source": "אמס (Google News)",
+    "publishedAt": "2026-11-11T09:30:53.000Z",
+    "summary": "בים: ישראל, יוון וקפריסין מתרגלות אסון סביבתי  אמס",
+    "query": "זיהום סביבתי ישראל",
+    "matchedKeywords": [],
+    "categories": [
+      "קיימות"
+    ],
+    "importance": "Low",
+    "relevanceTier": "weak",
+    "fetchedAt": "2026-11-15T11:48:42.891Z"
+  },
+  {
+    "title": "זיהום הבנזן במפרץ חיפה: הנזק הכלכלי לבזן מהשבתת העבודות - כחצי מיליון $ ביום",
+    "url": "https://infospot.co.il/n/half_a_million_dollar",
+    "source": "Infospot",
+    "publishedAt": "2026-11-11T00:00:00.000Z",
+    "summary": "העבודות במפעל גדיב, שהופסקו בעקבות דרישת המשרד להגנ\"ס, לאחר זיהום הבנזן החריג במפרץ חיפה, מושבתות במצטבר כבר כ-3 שבועות ומסבות לבזן נזק שעשוי להגיע לעשרות מיליוני ₪. החברה שוקלת פנייה לבית המשפט",
+    "matchedKeywords": [],
+    "categories": [
+      "חברות סביבה ישראליות"
+    ],
+    "importance": "Low",
+    "relevanceTier": "secondary",
+    "fetchedAt": "2026-11-15T11:48:43.471Z"
+  },
+  {
+    "title": "ועידת האקלים של האו\"ם נפתחת בטורקיה: ישראל תשתתף מרחוק בדיוני ובאירועי הוועידה בהובלת המשרד להגנת הסביבה | תשתיות אנרגיה",
+    "url": "https://www.tashtiot.co.il/2026/11/09/%D7%95%D7%A2%D7%99%D7%93%D7%AA-%D7%94%D7%90%D7%A7%D7%9C%D7%99%D7%9D-%D7%A9%D7%9C-%D7%94%D7%90%D7%95%D7%9D-%D7%A0%D7%A4%D7%AA%D7%97%D7%AA-%D7%91%D7%98%D7%95%D7%A8%D7%A7%D7%99%D7%94-%D7%99%D7%A9/",
+    "source": "Tashtiot (Google News)",
+    "publishedAt": "2026-11-10T08:49:03.000Z",
+    "summary": "ועידת האקלים של האו\"ם נפתחת בטורקיה: ישראל תשתתף מרחוק בדיוני ובאירועי הוועידה בהובלת המשרד להגנת הסביבה | תשתיות אנרגיה  Tashtiot",
+    "query": "זיהום סביבתי ישראל",
+    "matchedKeywords": [],
+    "categories": [
+      "קיימות"
+    ],
+    "importance": "Low",
+    "relevanceTier": "secondary",
+    "fetchedAt": "2026-11-15T11:48:42.891Z"
+  },
+  {
     "title": "איך למנוע הצפות בדרך טבעית?",
     "url": "https://www.zavit.org.il/%d7%90%d7%99%d7%9a-%d7%9c%d7%9e%d7%a0%d7%95%d7%a2-%d7%94%d7%a6%d7%a4%d7%95%d7%aa-%d7%91%d7%93%d7%a8%d7%9a-%d7%98%d7%91%d7%a2%d7%99%d7%aa/",
     "source": "זווית – סוכנות ידיעות למדע ולסביבה",
@@ -212,21 +327,6 @@
     "importance": "Low",
     "relevanceTier": "weak",
     "fetchedAt": "2026-11-08T11:06:47.226Z"
-  },
-  {
-    "title": "בשיאו של משבר הריחות בראשון: תחנת הניטור הציגה נתוני בנזן שגויים, המשרד להגנת הסביבה ידע ושתק",
-    "url": "https://shakuf.co.il/65470",
-    "source": "שקוף (Google News)",
-    "publishedAt": "2026-11-05T19:58:07.000Z",
-    "summary": "בשיאו של משבר הריחות בראשון: תחנת הניטור הציגה נתוני בנזן שגויים, המשרד להגנת הסביבה ידע ושתק  שקוף",
-    "query": "זיהום סביבתי ישראל",
-    "matchedKeywords": [],
-    "categories": [
-      "קיימות"
-    ],
-    "importance": "Low",
-    "relevanceTier": "secondary",
-    "fetchedAt": "2026-11-08T11:06:42.927Z"
   },
   {
     "title": "\"ישראל בדרך למשבר פסולת חסר תקדים\"",
@@ -484,82 +584,5 @@
     "importance": "Low",
     "relevanceTier": "strong",
     "fetchedAt": "2026-10-18T08:40:45.488Z"
-  },
-  {
-    "title": "על האירוויזיון ישראל לא הייתה מוותרת בכזאת קלות, למה על האקלים כן?",
-    "url": "https://www.greenpeace.org/israel/news/86827/%D7%A2%D7%9C-%D7%94%D7%90%D7%99%D7%A8%D7%95%D7%95%D7%99%D7%96%D7%99%D7%95%D7%9F-%D7%99%D7%A9%D7%A8%D7%90%D7%9C-%D7%9C%D7%90-%D7%94%D7%99%D7%99%D7%AA%D7%94-%D7%9E%D7%95%D7%95%D7%AA%D7%A8%D7%AA-%D7%91/",
-    "source": "Greenpeace (Google News)",
-    "publishedAt": "2026-10-15T09:53:19.000Z",
-    "summary": "על האירוויזיון ישראל לא הייתה מוותרת בכזאת קלות, למה על האקלים כן?  Greenpeace",
-    "query": "זיהום סביבתי ישראל",
-    "matchedKeywords": [],
-    "categories": [
-      "קיימות"
-    ],
-    "importance": "Low",
-    "relevanceTier": "weak",
-    "fetchedAt": "2026-10-18T08:40:45.489Z"
-  },
-  {
-    "title": "משבר הזיהום באיו\"ש יימשך אם נמשיך להעמיד פנים שיש שיתוף פעולה",
-    "url": "https://www.makorrishon.co.il/opinions/article/380156",
-    "source": "מקור ראשון (Google News)",
-    "publishedAt": "2026-10-13T11:01:41.000Z",
-    "summary": "משבר הזיהום באיו\"ש יימשך אם נמשיך להעמיד פנים שיש שיתוף פעולה  מקור ראשון",
-    "query": "טיפול בפסולת ישראל",
-    "matchedKeywords": [],
-    "categories": [
-      "קיימות"
-    ],
-    "importance": "Low",
-    "relevanceTier": "secondary",
-    "fetchedAt": "2026-10-18T08:40:45.488Z"
-  },
-  {
-    "title": "אומנות מיחזור המשכנתא ומשא ומתן מנצח | פרק #17 \"המבוגר האחראי\"",
-    "url": "https://youtu.be/VUL7IyDsaPA?si",
-    "source": "YouTube (Google News)",
-    "publishedAt": "2026-10-13T03:00:23.000Z",
-    "summary": "אומנות מיחזור המשכנתא ומשא ומתן מנצח | פרק #17 \"המבוגר האחראי\"  YouTube",
-    "query": "מפעל מחזור ישראל",
-    "matchedKeywords": [
-      "מיחזור"
-    ],
-    "categories": [
-      "מחזור"
-    ],
-    "importance": "Low",
-    "relevanceTier": "strong",
-    "fetchedAt": "2026-10-18T08:40:45.488Z"
-  },
-  {
-    "title": "מניית בזן צונחת אחרי הזיהום החריג - וראש העיר מזהיר: \"ילדינו לא שפני ניסיונות\"",
-    "url": "https://www.ynet.co.il/news/article/sjtzkgcsfx",
-    "source": "YNET (Google News)",
-    "publishedAt": "2026-10-11T20:22:00.000Z",
-    "summary": "מניית בזן צונחת אחרי הזיהום החריג - וראש העיר מזהיר: \"ילדינו לא שפני ניסיונות\"  YNET",
-    "query": "זיהום סביבתי ישראל",
-    "matchedKeywords": [],
-    "categories": [
-      "קיימות"
-    ],
-    "importance": "Low",
-    "relevanceTier": "secondary",
-    "fetchedAt": "2026-10-18T08:40:45.489Z"
-  },
-  {
-    "title": "הזיהום החריג בקריית אתא: \"מה עוד צריך לקרות כדי שהממשלה תתעורר?\"",
-    "url": "https://www.israelhayom.co.il/news/local/article/21604036",
-    "source": "היום (Google News)",
-    "publishedAt": "2026-10-11T19:28:00.000Z",
-    "summary": "הזיהום החריג בקריית אתא: \"מה עוד צריך לקרות כדי שהממשלה תתעורר?\"  היום",
-    "query": "זיהום סביבתי ישראל",
-    "matchedKeywords": [],
-    "categories": [
-      "קיימות"
-    ],
-    "importance": "Low",
-    "relevanceTier": "secondary",
-    "fetchedAt": "2026-10-18T08:40:45.489Z"
   }
 ]
