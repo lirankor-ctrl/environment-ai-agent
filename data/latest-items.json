@@ -1,5 +1,57 @@
 [
   {
+    "title": "השלכת פסולת בניין בחולון: משאית נתפסה והוחרמה",
+    "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5UUThCbFp6S1kydkJac05iNHJtVWVQblZ0QUJEMXpqbEsyTnAzWHRtVWJ2RUtuV1dtd1JYcERJS2VzREVYa21vV1Z5TXN2R0NIV254S3pR?oc=5",
+    "source": "השקמה חולון (Google News)",
+    "publishedAt": "2026-11-29T10:33:26.000Z",
+    "summary": "השלכת פסולת בניין בחולון: משאית נתפסה והוחרמה  השקמה חולון",
+    "query": "פסולת בניין ישראל",
+    "matchedKeywords": [
+      "פסולת",
+      "פסולת בניין"
+    ],
+    "categories": [
+      "ניהול פסולת"
+    ],
+    "importance": "High",
+    "relevanceTier": "strong",
+    "fetchedAt": "2026-11-29T13:01:12.587Z"
+  },
+  {
+    "title": "המועצה הארצית תדון במדיניות חדשה לטיפול בפסולת בניין, כדי לספק את צרכי המדינה בשנת 2050",
+    "url": "https://magdilim.co.il/261120261120/",
+    "source": "מגדילים (Google News)",
+    "publishedAt": "2026-11-26T09:28:41.000Z",
+    "summary": "המועצה הארצית תדון במדיניות חדשה לטיפול בפסולת בניין, כדי לספק את צרכי המדינה בשנת 2050  מגדילים",
+    "query": "פסולת בניין ישראל",
+    "matchedKeywords": [
+      "פסולת",
+      "פסולת בניין"
+    ],
+    "categories": [
+      "ניהול פסולת"
+    ],
+    "importance": "High",
+    "relevanceTier": "strong",
+    "fetchedAt": "2026-11-29T13:01:12.587Z"
+  },
+  {
+    "title": "המשרד להגנ\"ס: חוות שרתים עלולות להגדיל את זיהום האוויר ולטרפד את השגת יעדי האקלים",
+    "url": "https://infospot.co.il/n/data_centers_air_pollution",
+    "source": "Infospot",
+    "publishedAt": "2026-11-24T00:00:00.000Z",
+    "summary": "המשרד להגנ\"ס מזהיר מההשלכות הסביבתיות של חיבור חוות שרתים לרשת החשמל בלי היערכות מתאימה: גידול בפליטות המזהמים וגזי החממה, נזק כלכלי שנתי של כ-3 מיליארד ₪, התרחקות מיעדי האקלים והידלדלות מאגרי הגז הטבעי המקומיים",
+    "matchedKeywords": [],
+    "categories": [
+      "קיימות"
+    ],
+    "importance": "High",
+    "relevanceTier": "secondary",
+    "fetchedAt": "2026-11-29T13:01:13.239Z",
+    "imageUrl": "https://infospot.co.il/Content/UserFiles/Upload/333344444.png",
+    "imageSource": "article-img"
+  },
+  {
     "title": "המהלך של רשות החשמל: פחות גגות סולאריים, יותר זיהום אוויר",
     "url": "https://www.calcalist.co.il/local_news/article/rjchvmkyql",
     "source": "כלכליסט (Google News)",
@@ -123,25 +175,6 @@
     "imageSource": "article-img"
   },
   {
-    "title": "אגף הביטחון במזכרת בתיה מסכם פעילות: קנסות והורדת משאית מהכביש בעקבות השלכת פסולת, ואיתור שוהה בלתי חוקי באתר בנייה",
-    "url": "https://www.be106.net/280/164225",
-    "source": "BE106 (Google News)",
-    "publishedAt": "2026-11-08T06:11:53.000Z",
-    "summary": "אגף הביטחון במזכרת בתיה מסכם פעילות: קנסות והורדת משאית מהכביש בעקבות השלכת פסולת, ואיתור שוהה בלתי חוקי באתר בנייה  BE106",
-    "query": "טיפול בפסולת ישראל",
-    "matchedKeywords": [
-      "פסולת"
-    ],
-    "categories": [
-      "ניהול פסולת"
-    ],
-    "importance": "High",
-    "relevanceTier": "strong",
-    "fetchedAt": "2026-11-08T11:06:42.927Z",
-    "imageUrl": "https://cdn.be106.net/p/NH7058e04a9dea6.jpg",
-    "imageSource": "og:image"
-  },
-  {
     "title": "קנס של 1.13 מיליון שקל לדלק מנטה בגין זיהום אוויר בירושלים",
     "url": "https://www.makorrishon.co.il/news/health/article/388010",
     "source": "מקור ראשון (Google News)",
@@ -191,22 +224,6 @@
     "imageSource": "og:image"
   },
   {
-    "title": "בעקבות זיהום האוויר החריג: עיריית חיפה שוקלת שלא לחדש את רישיון העסק של בזן",
-    "url": "https://infospot.co.il/n/unusual_air_pollution1",
-    "source": "Infospot",
-    "publishedAt": "2026-10-26T00:00:00.000Z",
-    "summary": "עיריית חיפה זימנה את הנהלת קבוצת בזן לשימוע לקראת אפשרות שהיא לא תחדש את רישיונותיהם שצפויים לפוג בסוף החודש. שוב: עבודות התחזוקה בגדיב הופסקו בגלל ריכוזי בנזן גבוהים",
-    "matchedKeywords": [],
-    "categories": [
-      "קיימות"
-    ],
-    "importance": "High",
-    "relevanceTier": "secondary",
-    "fetchedAt": "2026-11-01T11:05:38.597Z",
-    "imageUrl": "https://infospot.co.il/Content/UserFiles/Upload/333344444.png",
-    "imageSource": "article-img"
-  },
-  {
     "title": "אתר \"ברק\" לפסולת בניין ליד ג'למה ייפתח בסוף נובמבר וישרת את חיפה ורשויות המפרץ",
     "url": "https://hkn.co.il/archives/213800",
     "source": "HKN חיפה והקריות (Google News)",
@@ -241,36 +258,99 @@
     "fetchedAt": "2026-11-08T11:06:47.226Z"
   },
   {
-    "title": "חיות את הרגע: פרפר דרומי הצלף",
-    "url": "https://www.zavit.org.il/%d7%97%d7%99%d7%95%d7%aa-%d7%90%d7%aa-%d7%94%d7%a8%d7%92%d7%a2-%d7%a4%d7%a8%d7%a4%d7%a8-%d7%93%d7%a8%d7%95%d7%9e%d7%99-%d7%94%d7%a6%d7%9c%d7%a3/",
-    "source": "זווית – סוכנות ידיעות למדע ולסביבה",
-    "publishedAt": "2026-10-29T15:10:08.000Z",
-    "summary": "הוא בולט בצבע כתום זורח, נודד באופן שמזכיר מרוץ שליחים בין-דורי, ומתברר שמשבר האקלים דווקא משחק לטובתו. כיצד הופך הפרפר האפריקאי הקטן ל\"מדחום של הטבע\", ואיך כולנו יכולים לעזור במחקר עליו? השאלות החמות על החיות הכי מעניינות ..",
-    "matchedKeywords": [
-      "מחקר"
-    ],
+    "title": "המשבר בישראל מחריף - וארגוני הסביבה דורשים פעולה מיידית: \"אין זמן לבזבז\"",
+    "url": "https://www.maariv.co.il/news/israel/article-1393087",
+    "source": "מעריב (Google News)",
+    "publishedAt": "2026-11-29T06:35:00.000Z",
+    "summary": "המשבר בישראל מחריף - וארגוני הסביבה דורשים פעולה מיידית: \"אין זמן לבזבז\"  מעריב",
+    "query": "מיחזור פסולת ישראל",
+    "matchedKeywords": [],
     "categories": [
-      "מחקרים ופיתוח"
+      "קיימות"
     ],
-    "importance": "Medium",
+    "importance": "Low",
     "relevanceTier": "weak",
-    "fetchedAt": "2026-11-01T11:05:41.946Z"
+    "fetchedAt": "2026-11-29T13:01:12.587Z"
   },
   {
-    "title": "לאן פרחו הפרפרים: שינוי האקלים משנה את אזורי התפוצה של פרפרים",
-    "url": "https://www.zavit.org.il/%d7%9c%d7%90%d7%9f-%d7%a4%d7%a8%d7%97%d7%95-%d7%94%d7%a4%d7%a8%d7%a4%d7%a8%d7%99%d7%9d-%d7%a9%d7%99%d7%a0%d7%95%d7%99-%d7%94%d7%90%d7%a7%d7%9c%d7%99%d7%9d-%d7%9e%d7%a9%d7%a0%d7%94-%d7%90%d7%aa-%d7%90/",
-    "source": "זווית – סוכנות ידיעות למדע ולסביבה",
-    "publishedAt": "2026-10-29T14:47:42.000Z",
-    "summary": "מחקר מקיף, שבחן שינויים בתפוצת הפרפרים בעולם ובישראל, גילה כי שינוי האקלים עומד מאחורי רבות מהמגמות הללו וכי הוא עלול להביא בהמשך אף להיעלמות מיני פרפרים ..",
+    "title": "סוף לזיהום העשן בגבעת זאב? המינהל האזרחי נכנע לדרישות ראש העיר",
+    "url": "https://www.kikar.co.il/israel-news/givat-zeev-waste-facility-reopening-smoke-pollutio",
+    "source": "כיכר השבת (Google News)",
+    "publishedAt": "2026-11-27T11:31:52.000Z",
+    "summary": "סוף לזיהום העשן בגבעת זאב? המינהל האזרחי נכנע לדרישות ראש העיר  כיכר השבת",
+    "query": "זיהום סביבתי ישראל",
+    "matchedKeywords": [],
+    "categories": [
+      "קיימות"
+    ],
+    "importance": "Low",
+    "relevanceTier": "secondary",
+    "fetchedAt": "2026-11-29T13:01:12.587Z"
+  },
+  {
+    "title": "סוף למפגעי העשן בירושלים? התוכנית למיגור שריפות הפסולת",
+    "url": "https://www.walla.co.il/news/israel/383963398",
+    "source": "וואלה (Google News)",
+    "publishedAt": "2026-11-27T11:04:25.000Z",
+    "summary": "סוף למפגעי העשן בירושלים? התוכנית למיגור שריפות הפסולת  וואלה",
+    "query": "טיפול בפסולת ישראל",
     "matchedKeywords": [
-      "מחקר"
+      "פסולת"
     ],
     "categories": [
-      "מחקרים ופיתוח"
+      "ניהול פסולת"
     ],
-    "importance": "Medium",
+    "importance": "Low",
+    "relevanceTier": "strong",
+    "fetchedAt": "2026-11-29T13:01:12.587Z"
+  },
+  {
+    "title": "ישראל קוברת את הפסולת שלה במקום להפיק ממנה אנרגיה",
+    "url": "https://www.calcalist.co.il/local_news/article/hyeh5hnjmg",
+    "source": "כלכליסט (Google News)",
+    "publishedAt": "2026-11-25T12:34:00.000Z",
+    "summary": "ישראל קוברת את הפסולת שלה במקום להפיק ממנה אנרגיה  כלכליסט",
+    "query": "מיחזור פסולת ישראל",
+    "matchedKeywords": [
+      "פסולת"
+    ],
+    "categories": [
+      "ניהול פסולת"
+    ],
+    "importance": "Low",
+    "relevanceTier": "strong",
+    "fetchedAt": "2026-11-29T13:01:12.587Z"
+  },
+  {
+    "title": "האם המאבק הבינלאומי בהתחממות הגלובלית הגיע לנקודת קיפאון?",
+    "url": "https://www.zavit.org.il/%d7%94%d7%90%d7%9d-%d7%94%d7%9e%d7%90%d7%91%d7%a7-%d7%94%d7%91%d7%99%d7%a0%d7%9c%d7%90%d7%95%d7%9e%d7%99-%d7%91%d7%94%d7%aa%d7%97%d7%9e%d7%9e%d7%95%d7%aa-%d7%94%d7%92%d7%9c%d7%95%d7%91%d7%9c%d7%99/",
+    "source": "זווית – סוכנות ידיעות למדע ולסביבה",
+    "publishedAt": "2026-11-23T12:37:07.000Z",
+    "summary": "בעוד ועידת האקלים השנתית הסתיימה ללא הישגים משמעותיים, שיעור גזי החממה באטמוספרה ממשיך לעלות ולהאיץ את שינוי האקלים. האם המשמעות היא שוועידות האקלים סיימו את תפקידן? לא בהכרח ..",
+    "matchedKeywords": [],
+    "categories": [
+      "קיימות"
+    ],
+    "importance": "Low",
     "relevanceTier": "weak",
-    "fetchedAt": "2026-11-01T11:05:41.947Z"
+    "fetchedAt": "2026-11-29T13:01:16.682Z"
+  },
+  {
+    "title": "לשתות את המשקה ולאכול את האריזה: המהפכה שתנסה להעלים את הפלסטיק מחיינו",
+    "url": "https://www.israelhayom.co.il/news/environment/article/21906431",
+    "source": "היום (Google News)",
+    "publishedAt": "2026-11-22T13:11:29.000Z",
+    "summary": "לשתות את המשקה ולאכול את האריזה: המהפכה שתנסה להעלים את הפלסטיק מחיינו  היום",
+    "query": "פסולת פלסטיק ישראל",
+    "matchedKeywords": [
+      "פלסטיק"
+    ],
+    "categories": [
+      "מחזור פלסטיק"
+    ],
+    "importance": "Low",
+    "relevanceTier": "strong",
+    "fetchedAt": "2026-11-29T13:01:12.587Z"
   },
   {
     "title": "העיר הירוקה: תכנון עירוני נכון הוא חלק מהותי בבניית ערים מקיימות",
@@ -524,135 +604,5 @@
     "importance": "Low",
     "relevanceTier": "strong",
     "fetchedAt": "2026-11-01T11:05:37.992Z"
-  },
-  {
-    "title": "נמל המפרץ הופך את חיפה לירוקה יותר: אוניית צים התחברה לחשמל מהחוף בנמל המפרץ",
-    "url": "https://nws.report/economy/155451/",
-    "source": "NWS חדשות חיפה והסביבה (Google News)",
-    "publishedAt": "2026-10-29T15:08:14.000Z",
-    "summary": "נמל המפרץ הופך את חיפה לירוקה יותר: אוניית צים התחברה לחשמל מהחוף בנמל המפרץ  NWS חדשות חיפה והסביבה",
-    "query": "זיהום סביבתי ישראל",
-    "matchedKeywords": [],
-    "categories": [
-      "חברות סביבה ישראליות"
-    ],
-    "importance": "Low",
-    "relevanceTier": "weak",
-    "fetchedAt": "2026-11-01T11:05:37.993Z"
-  },
-  {
-    "title": "מאות מיליוני כדורים בשנה: הצד המזהם של הספורט הבריא",
-    "url": "https://www.zavit.org.il/%d7%9e%d7%90%d7%95%d7%aa-%d7%9e%d7%99%d7%9c%d7%99%d7%95%d7%a0%d7%99-%d7%9b%d7%93%d7%95%d7%a8%d7%99%d7%9d-%d7%91%d7%a9%d7%a0%d7%94-%d7%94%d7%a6%d7%93-%d7%94%d7%9e%d7%96%d7%94%d7%9d-%d7%a9%d7%9c-%d7%94/",
-    "source": "זווית – סוכנות ידיעות למדע ולסביבה",
-    "publishedAt": "2026-10-29T14:57:39.000Z",
-    "summary": "מעל 330 מיליון כדורי טניס מיוצרים בעולם מדי שנה, ורובם אינם ממוחזרים. מה המחיר הסביבתי של הספורט שאנחנו אוהבים, ואילו פתרונות חדשניים יכולים לצמצם את הזיהום? ..",
-    "matchedKeywords": [],
-    "categories": [
-      "קיימות"
-    ],
-    "importance": "Low",
-    "relevanceTier": "secondary",
-    "fetchedAt": "2026-11-01T11:05:41.946Z"
-  },
-  {
-    "title": "הגנת הסביבה: לשקם משרד שכמעט חרב",
-    "url": "https://www.calcalist.co.il/local_news/article/cl8ard22d",
-    "source": "Calcalist (Google News)",
-    "publishedAt": "2026-10-28T04:00:00.000Z",
-    "summary": "הגנת הסביבה: לשקם משרד שכמעט חרב  Calcalist",
-    "query": "טיפול בפסולת ישראל",
-    "matchedKeywords": [],
-    "categories": [
-      "קיימות"
-    ],
-    "importance": "Low",
-    "relevanceTier": "secondary",
-    "fetchedAt": "2026-11-01T11:05:37.992Z"
-  },
-  {
-    "title": "דרושים יותר ממאה ימים לשיקום הסביבה – זה מה שנעשה",
-    "url": "https://shakuf.co.il/65180",
-    "source": "שקוף (Google News)",
-    "publishedAt": "2026-10-26T23:23:22.000Z",
-    "summary": "דרושים יותר ממאה ימים לשיקום הסביבה – זה מה שנעשה  שקוף",
-    "query": "זיהום סביבתי ישראל",
-    "matchedKeywords": [],
-    "categories": [
-      "קיימות"
-    ],
-    "importance": "Low",
-    "relevanceTier": "weak",
-    "fetchedAt": "2026-11-01T11:05:37.993Z"
-  },
-  {
-    "title": "משרד האנרגיה מקדם גיבוש תוכנית לאומית בנושא היתוך גרעיני",
-    "url": "https://infospot.co.il/n/nuclear_fusion_energy",
-    "source": "Infospot",
-    "publishedAt": "2026-10-26T00:00:00.000Z",
-    "summary": "דוח של משרד האנרגיה מציע לפעול בהקדם כדי להבטיח את השתלבותה של ישראל בתחום המפתחת של היתוך גרעיני - מקור אנרגיה נקי ובטוח שייתן מענה לביקוש הגובר לחשמל ויסייע בהתמודדות עם משבר האקלים",
-    "matchedKeywords": [],
-    "categories": [
-      "קיימות"
-    ],
-    "importance": "Low",
-    "relevanceTier": "secondary",
-    "fetchedAt": "2026-11-01T11:05:38.597Z"
-  },
-  {
-    "title": "בחסות המלחמה, משבר האקלים הפך לבעיה ביטחונית-אסטרטגית דחופה",
-    "url": "https://www.makorrishon.co.il/news/eco/article/384927",
-    "source": "מקור ראשון (Google News)",
-    "publishedAt": "2026-10-25T14:57:15.000Z",
-    "summary": "בחסות המלחמה, משבר האקלים הפך לבעיה ביטחונית-אסטרטגית דחופה  מקור ראשון",
-    "query": "פסולת פלסטיק ישראל",
-    "matchedKeywords": [],
-    "categories": [
-      "קיימות"
-    ],
-    "importance": "Low",
-    "relevanceTier": "weak",
-    "fetchedAt": "2026-11-01T11:05:37.992Z"
-  },
-  {
-    "title": "דיפלומטיית אקלים היא אינטרס ביטחוני ישראלי",
-    "url": "https://www.zavit.org.il/%d7%93%d7%99%d7%a4%d7%9c%d7%95%d7%9e%d7%98%d7%99%d7%99%d7%aa-%d7%90%d7%a7%d7%9c%d7%99%d7%9d-%d7%94%d7%99%d7%90-%d7%90%d7%99%d7%a0%d7%98%d7%a8%d7%a1-%d7%91%d7%99%d7%98%d7%97%d7%95%d7%a0%d7%99-%d7%99/",
-    "source": "זווית – סוכנות ידיעות למדע ולסביבה",
-    "publishedAt": "2026-10-25T14:35:31.000Z",
-    "summary": "שינוי האקלים חוצה גבולות מדיניים וכדי להיערך באופן מיטבי להתמודדות עם הסיכונים שנובעים ממנו דרוש שיתוף פעולה עם מדינות האזור ..",
-    "matchedKeywords": [],
-    "categories": [
-      "קיימות"
-    ],
-    "importance": "Low",
-    "relevanceTier": "weak",
-    "fetchedAt": "2026-11-01T11:05:41.947Z"
-  },
-  {
-    "title": "שינוי האקלים כמעצב על: מבחן המשילות של הממשלה הבאה",
-    "url": "https://www.zavit.org.il/%d7%a9%d7%99%d7%a0%d7%95%d7%99-%d7%94%d7%90%d7%a7%d7%9c%d7%99%d7%9d-%d7%9b%d7%9e%d7%a2%d7%a6%d7%91-%d7%a2%d7%9c-%d7%9e%d7%91%d7%97%d7%9f-%d7%94%d7%9e%d7%a9%d7%99%d7%9c%d7%95%d7%aa-%d7%a9%d7%9c-%d7%94/",
-    "source": "זווית – סוכנות ידיעות למדע ולסביבה",
-    "publishedAt": "2026-10-24T09:10:10.000Z",
-    "summary": "הממשלה הבאה תיבחן ביכולתה להפוך את הסיכון האקלימי לשיקול קבוע בקבלת ההחלטות ..",
-    "matchedKeywords": [],
-    "categories": [
-      "קיימות"
-    ],
-    "importance": "Low",
-    "relevanceTier": "weak",
-    "fetchedAt": "2026-10-25T09:02:41.464Z"
-  },
-  {
-    "title": "שיא החום, שיא המחיר: למה הפירות והירקות שלנו הולכים ומתייקרים?",
-    "url": "https://www.zavit.org.il/%d7%a9%d7%99%d7%90-%d7%94%d7%97%d7%95%d7%9d-%d7%a9%d7%99%d7%90-%d7%94%d7%9e%d7%97%d7%99%d7%a8-%d7%9c%d7%9e%d7%94-%d7%94%d7%a4%d7%99%d7%a8%d7%95%d7%aa-%d7%95%d7%94%d7%99%d7%a8%d7%a7%d7%95%d7%aa/",
-    "source": "זווית – סוכנות ידיעות למדע ולסביבה",
-    "publishedAt": "2026-10-24T08:57:27.000Z",
-    "summary": "לרגל יום המזון העולמי, עולה השאלה עד כמה מערכת המזון שלנו ערוכה למציאות של שינוי אקלים, ומה אפשר לעשות כדי להבטיח שגם בעתיד נוכל לקנות מזון במחיר סביר ..",
-    "matchedKeywords": [],
-    "categories": [
-      "קיימות"
-    ],
-    "importance": "Low",
-    "relevanceTier": "weak",
-    "fetchedAt": "2026-10-25T09:02:41.464Z"
   }
 ]
