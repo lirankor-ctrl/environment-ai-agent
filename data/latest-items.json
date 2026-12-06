@@ -175,55 +175,6 @@
     "imageSource": "article-img"
   },
   {
-    "title": "קנס של 1.13 מיליון שקל לדלק מנטה בגין זיהום אוויר בירושלים",
-    "url": "https://www.makorrishon.co.il/news/health/article/388010",
-    "source": "מקור ראשון (Google News)",
-    "publishedAt": "2026-11-02T11:34:08.000Z",
-    "summary": "קנס של 1.13 מיליון שקל לדלק מנטה בגין זיהום אוויר בירושלים  מקור ראשון",
-    "query": "זיהום סביבתי ישראל",
-    "matchedKeywords": [],
-    "categories": [
-      "קיימות"
-    ],
-    "importance": "High",
-    "relevanceTier": "secondary",
-    "fetchedAt": "2026-11-08T11:06:42.927Z"
-  },
-  {
-    "title": "זיהום, תחלואה וסכנה ביטחונית: בג\"ץ יכריע על גורל תחנת הכוח",
-    "url": "https://www.israelhayom.co.il/news/local/article/21759608",
-    "source": "היום (Google News)",
-    "publishedAt": "2026-11-02T11:18:21.000Z",
-    "summary": "זיהום, תחלואה וסכנה ביטחונית: בג\"ץ יכריע על גורל תחנת הכוח  היום",
-    "query": "זיהום סביבתי ישראל",
-    "matchedKeywords": [],
-    "categories": [
-      "קיימות"
-    ],
-    "importance": "High",
-    "relevanceTier": "secondary",
-    "fetchedAt": "2026-11-08T11:06:42.927Z"
-  },
-  {
-    "title": "כמעט מחצית מהפסולת בישראל מגיעה לאפעה – והמטמנה קורסת",
-    "url": "https://www.ynet.co.il/environment-science/article/hkrkn9qpmx",
-    "source": "YNET (Google News)",
-    "publishedAt": "2026-11-01T05:07:14.000Z",
-    "summary": "כמעט מחצית מהפסולת בישראל מגיעה לאפעה – והמטמנה קורסת  YNET",
-    "query": "הטמנה פסולת ישראל",
-    "matchedKeywords": [
-      "פסולת"
-    ],
-    "categories": [
-      "ניהול פסולת"
-    ],
-    "importance": "High",
-    "relevanceTier": "strong",
-    "fetchedAt": "2026-11-01T11:05:37.992Z",
-    "imageUrl": "https://ynet-pic1.yit.co.il/picserver6/crop_images/2026/10/31/rkkd3q7pfg/rkkd3q7pfg_0_286_1600_901_0_large.jpg",
-    "imageSource": "og:image"
-  },
-  {
     "title": "אתר \"ברק\" לפסולת בניין ליד ג'למה ייפתח בסוף נובמבר וישרת את חיפה ורשויות המפרץ",
     "url": "https://hkn.co.il/archives/213800",
     "source": "HKN חיפה והקריות (Google News)",
@@ -242,20 +193,50 @@
     "fetchedAt": "2026-11-15T11:48:42.891Z"
   },
   {
-    "title": "איך יראו בעתיד היערות בישראל?",
-    "url": "https://www.zavit.org.il/%d7%90%d7%99%d7%9a-%d7%99%d7%a8%d7%90%d7%95-%d7%91%d7%a2%d7%aa%d7%99%d7%93-%d7%94%d7%99%d7%a2%d7%a8%d7%95%d7%aa-%d7%91%d7%99%d7%a9%d7%a8%d7%90%d7%9c/",
-    "source": "זווית – סוכנות ידיעות למדע ולסביבה",
-    "publishedAt": "2026-11-05T17:35:18.000Z",
-    "summary": "שינוי האקלים צפוי, בין היתר, לשנות את התנאים שבהם גדלים העצים ביערות בישראל. מחקר חדש בחן אילו מיני עצים מצליחים לתפקד בטמפרטורות גבוהות, כיצד הם מתמודדים עם מחסור במים – ומה אפשר ללמוד מכך על נטיעות עתידיות ..",
+    "title": "מסתמן: נעם תיבון ימונה לשר להגנת הסביבה",
+    "url": "https://infospot.co.il/n/environmental_protection_minister_appointment",
+    "source": "Infospot",
+    "publishedAt": "2026-12-02T00:00:00.000Z",
+    "summary": "ח\"כ נעם תיבון ממפלגת \"יש עתיד\" מיועד להתמנות לשר להגנ\"ס, אם הממשלה בראשות גדי איזנקוט אכן תושבע. אילו נושאים עיקריים יהיו על סדר יומו?",
+    "matchedKeywords": [],
+    "categories": [
+      "קיימות"
+    ],
+    "importance": "Low",
+    "relevanceTier": "weak",
+    "fetchedAt": "2026-12-06T13:00:37.977Z"
+  },
+  {
+    "title": "מפל\"ס: פורסמו עדכונים לחישוב פליטות",
+    "url": "https://infospot.co.il/n/emissions_calculation_updates",
+    "source": "Infospot",
+    "publishedAt": "2026-11-30T00:00:00.000Z",
+    "summary": "פורסמו מספר טיוטות לעדכון ההוראות לחישוב הפליטות לאוויר למפל\"ס מ: כלי צמ\"ה, שריפות פסולת, ומתקני קומפוסט, לצד עדכון מחשבון לחישוב פליטות מבוקרות ממטמנות ושינוי בהליך לקביעת מורשי כניסה ראשונית לפורטל תעשייה",
     "matchedKeywords": [
-      "מחקר"
+      "פסולת",
+      "קומפוסט"
     ],
     "categories": [
-      "מחקרים ופיתוח"
+      "מחזור",
+      "ניהול פסולת"
     ],
-    "importance": "Medium",
+    "importance": "Low",
+    "relevanceTier": "strong",
+    "fetchedAt": "2026-12-06T13:00:37.977Z"
+  },
+  {
+    "title": "ועידת האקלים השנתית של האו\"ם ננעלה בלי הסכם",
+    "url": "https://infospot.co.il/n/climate_conference",
+    "source": "Infospot",
+    "publishedAt": "2026-11-30T00:00:00.000Z",
+    "summary": "ועידת האקלים של האו\"ם שהתקיימה השנה בטורקיה ננעלה בלי שהמדינות המשתתפות הגיעו להסכם. ישראל השתתפה השנה מרחוק ובדרג המקצועי בלבד",
+    "matchedKeywords": [],
+    "categories": [
+      "קיימות"
+    ],
+    "importance": "Low",
     "relevanceTier": "secondary",
-    "fetchedAt": "2026-11-08T11:06:47.226Z"
+    "fetchedAt": "2026-12-06T13:00:37.977Z"
   },
   {
     "title": "המשבר בישראל מחריף - וארגוני הסביבה דורשים פעולה מיידית: \"אין זמן לבזבז\"",
@@ -510,99 +491,5 @@
     "importance": "Low",
     "relevanceTier": "weak",
     "fetchedAt": "2026-11-08T11:06:47.226Z"
-  },
-  {
-    "title": "\"ישראל בדרך למשבר פסולת חסר תקדים\"",
-    "url": "https://www.calcalist.co.il/conferences/article/rkkyscytze",
-    "source": "Calcalist (Google News)",
-    "publishedAt": "2026-11-05T10:49:00.000Z",
-    "summary": "\"ישראל בדרך למשבר פסולת חסר תקדים\"  Calcalist",
-    "query": "הטמנה פסולת ישראל",
-    "matchedKeywords": [
-      "פסולת"
-    ],
-    "categories": [
-      "ניהול פסולת"
-    ],
-    "importance": "Low",
-    "relevanceTier": "strong",
-    "fetchedAt": "2026-11-08T11:06:42.927Z"
-  },
-  {
-    "title": "זיהום השפכים בגדה נותן השראה למי שמבקשים לבטל את השפעת הרשות הפלסטינית",
-    "url": "https://www.haaretz.co.il/opinions/zafrir/2026-11-04/ty-article-opinion/.premium/000001a1-a67c-d2e9-a5ad-befed4020000",
-    "source": "הארץ (Google News)",
-    "publishedAt": "2026-11-04T18:00:00.000Z",
-    "summary": "זיהום השפכים בגדה נותן השראה למי שמבקשים לבטל את השפעת הרשות הפלסטינית  הארץ",
-    "query": "זיהום סביבתי ישראל",
-    "matchedKeywords": [],
-    "categories": [
-      "קיימות"
-    ],
-    "importance": "Low",
-    "relevanceTier": "secondary",
-    "fetchedAt": "2026-11-08T11:06:42.927Z"
-  },
-  {
-    "title": "עיצום כספי של יותר מ־1.13 מיליון ₪ לתחנת דלק",
-    "url": "https://infospot.co.il/n/gas_station_million_shekel_fine",
-    "source": "Infospot",
-    "publishedAt": "2026-11-04T00:00:00.000Z",
-    "summary": "המשרד להגנת הסביבה הטיל את העיצום הכספי בגלל שורה של ליקויים שנמצאו בתחנת דלק בירושלים, בהם היעדר תיעוד של נתוני הניטור הרציף של מערכת מישוב אדי הדלק",
-    "matchedKeywords": [],
-    "categories": [
-      "קיימות"
-    ],
-    "importance": "Low",
-    "relevanceTier": "secondary",
-    "fetchedAt": "2026-11-08T11:06:43.794Z"
-  },
-  {
-    "title": "אחרי כעשור: ישראל אשררה את תיקון קיגאלי לפרוטוקול מונטריאול",
-    "url": "https://infospot.co.il/n/kigali_amendment_refrigerants",
-    "source": "Infospot",
-    "publishedAt": "2026-11-02T00:00:00.000Z",
-    "summary": "ישראל השלימה את ההיערכות הנדרשת, ואשררה את האמנה הבינלאומית שמטרתה לצמצם את השימוש בגזי קירור מסוג HFC כיוון שהם מגבירים את שינוי האקלים. ההתחייבות העיקרית: צמצום הייבוא ב-85% עד 2036",
-    "matchedKeywords": [],
-    "categories": [
-      "קיימות"
-    ],
-    "importance": "Low",
-    "relevanceTier": "weak",
-    "fetchedAt": "2026-11-08T11:06:43.794Z"
-  },
-  {
-    "title": "מרכז מיחזור בסטנדרטים בינלאומיים ומרכז מבקרים ארצי יוקמו באילת. הונחה אבן הפינה להקמת מרכז מבקרים והסברה ראשון מסוגו בישראל, באזור התעשייה שחורת,",
-    "url": "https://www.eilatredc.co.il/articles/%D7%9E%D7%A8%D7%9B%D7%96-%D7%9E%D7%99%D7%97%D7%96%D7%95%D7%A8-%D7%91%D7%A1%D7%98%D7%A0%D7%93%D7%A8%D7%98%D7%99%D7%9D-%D7%91%D7%99%D7%A0%D7%9C%D7%90%D7%95%D7%9E%D7%99%D7%99%D7%9D-%D7%95%D7%9E%D7%A8/",
-    "source": "רד סי אילת (Google News)",
-    "publishedAt": "2026-11-01T09:58:05.000Z",
-    "summary": "מרכז מיחזור בסטנדרטים בינלאומיים ומרכז מבקרים ארצי יוקמו באילת. הונחה אבן הפינה להקמת מרכז מבקרים והסברה ראשון מסוגו בישראל, באזור התעשייה שחורת,  רד סי אילת",
-    "query": "מפעל מחזור ישראל",
-    "matchedKeywords": [
-      "מיחזור"
-    ],
-    "categories": [
-      "מחזור"
-    ],
-    "importance": "Low",
-    "relevanceTier": "strong",
-    "fetchedAt": "2026-11-01T11:05:37.992Z"
-  },
-  {
-    "title": "מסך עשן תקציבי: שרפות הפסולת הוגדרו כאיום לאומי, התוכנית למיגורן לא קיבלה אגורה",
-    "url": "https://www.zman.co.il/737569/",
-    "source": "זמן ישראל (Google News)",
-    "publishedAt": "2026-10-31T03:55:38.000Z",
-    "summary": "מסך עשן תקציבי: שרפות הפסולת הוגדרו כאיום לאומי, התוכנית למיגורן לא קיבלה אגורה  זמן ישראל",
-    "query": "טיפול בפסולת ישראל",
-    "matchedKeywords": [
-      "פסולת"
-    ],
-    "categories": [
-      "ניהול פסולת"
-    ],
-    "importance": "Low",
-    "relevanceTier": "strong",
-    "fetchedAt": "2026-11-01T11:05:37.992Z"
   }
 ]
