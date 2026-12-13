@@ -1,46 +1,357 @@
 {
-  "date": "2026-12-06",
-  "recommendedNew": [],
-  "underObservation": [],
+  "date": "2026-12-13",
+  "recommendedNew": [
+    {
+      "name": "Hayadan",
+      "domain": "hayadan.org.il",
+      "url": "https://hayadan.org.il/",
+      "sampleUrl": "https://www.hayadan.org.il/noam-tibon-environment-ministry-seven-changes",
+      "score": 8,
+      "totalCount": 2,
+      "relevantCount": 2,
+      "datedCount": 2,
+      "access": {
+        "rss": true,
+        "rssUrl": "https://hayadan.org.il/feed",
+        "html": true
+      },
+      "verdict": "ADD",
+      "reason": "2/2 פריטים רלוונטיים ב-30 הימים האחרונים · זמין דרך RSS · ציון 8/10"
+    },
+    {
+      "name": "YNET",
+      "domain": "ynet.co.il",
+      "url": "https://ynet.co.il/",
+      "sampleUrl": "https://www.ynet.co.il/environment-science/article/sys90v4eqx",
+      "score": 7,
+      "totalCount": 19,
+      "relevantCount": 8,
+      "datedCount": 19,
+      "access": {
+        "rss": false,
+        "html": true
+      },
+      "verdict": "ADD",
+      "reason": "8/19 פריטים רלוונטיים ב-30 הימים האחרונים · נגיש לגריפת HTML · ציון 7/10"
+    },
+    {
+      "name": "כלכליסט",
+      "domain": "calcalist.co.il",
+      "url": "https://calcalist.co.il/",
+      "sampleUrl": "https://www.calcalist.co.il/shopping/article/hjj79kcyxe",
+      "score": 7,
+      "totalCount": 9,
+      "relevantCount": 4,
+      "datedCount": 9,
+      "access": {
+        "rss": false,
+        "html": true
+      },
+      "verdict": "ADD",
+      "reason": "4/9 פריטים רלוונטיים ב-30 הימים האחרונים · נגיש לגריפת HTML · ציון 7/10"
+    },
+    {
+      "name": "וואלה",
+      "domain": "walla.co.il",
+      "url": "https://walla.co.il/",
+      "sampleUrl": "https://www.walla.co.il/sheva/south-business/383965316",
+      "score": 7,
+      "totalCount": 12,
+      "relevantCount": 7,
+      "datedCount": 12,
+      "access": {
+        "rss": false,
+        "html": true
+      },
+      "verdict": "ADD",
+      "reason": "7/12 פריטים רלוונטיים ב-30 הימים האחרונים · נגיש לגריפת HTML · ציון 7/10"
+    },
+    {
+      "name": "הארץ",
+      "domain": "haaretz.co.il",
+      "url": "https://haaretz.co.il/",
+      "sampleUrl": "https://www.haaretz.co.il/blogs/fromthearchives/2026-11-24/ty-article/000001a2-0c19-d221-a3e3-0d1f53330000",
+      "score": 7,
+      "totalCount": 8,
+      "relevantCount": 4,
+      "datedCount": 8,
+      "access": {
+        "rss": false,
+        "html": true
+      },
+      "verdict": "ADD",
+      "reason": "4/8 פריטים רלוונטיים ב-30 הימים האחרונים · נגיש לגריפת HTML · ציון 7/10"
+    },
+    {
+      "name": "כיכר השבת",
+      "domain": "kikar.co.il",
+      "url": "https://kikar.co.il/",
+      "sampleUrl": "https://www.kikar.co.il/israel-news/three-arrested-illegal-waste-dumping-tzur-natan-pa",
+      "score": 7,
+      "totalCount": 5,
+      "relevantCount": 2,
+      "datedCount": 5,
+      "access": {
+        "rss": true,
+        "rssUrl": "https://kikar.co.il/feed",
+        "html": true
+      },
+      "verdict": "ADD",
+      "reason": "2/5 פריטים רלוונטיים ב-30 הימים האחרונים · זמין דרך RSS · ציון 7/10"
+    }
+  ],
+  "underObservation": [
+    {
+      "name": "כאן נעים",
+      "domain": "kanisrael.co.il",
+      "url": "https://kanisrael.co.il/",
+      "sampleUrl": "https://kanisrael.co.il/%D7%9E%D7%91%D7%A6%D7%A2-%D7%90%D7%A8%D7%A6%D7%99-%D7%A0%D7%92%D7%93-%D7%A9%D7%A8%D7%99%D7%A4%D7%95%D7%AA-%D7%94%D7%A4%D7%A1%D7%95%D7%9C%D7%AA-%D7%A7%D7%A0%D7%A1%D7%95%D7%AA-%D7%91%D7%90%D7%9C%D7%A4/",
+      "score": 8,
+      "totalCount": 1,
+      "relevantCount": 1,
+      "datedCount": 1,
+      "access": {
+        "rss": true,
+        "rssUrl": "https://kanisrael.co.il/feed/",
+        "html": false
+      },
+      "verdict": "OBSERVE",
+      "reason": "1/1 פריטים רלוונטיים ב-30 הימים האחרונים · זמין דרך RSS · ציון 8/10"
+    },
+    {
+      "name": "NWS חדשות חיפה והסביבה",
+      "domain": "nws.report",
+      "url": "https://nws.report/",
+      "sampleUrl": "https://nws.report/health-and-environment/157570/",
+      "score": 8,
+      "totalCount": 1,
+      "relevantCount": 1,
+      "datedCount": 1,
+      "access": {
+        "rss": true,
+        "rssUrl": "https://nws.report/feed",
+        "html": true
+      },
+      "verdict": "OBSERVE",
+      "reason": "1/1 פריטים רלוונטיים ב-30 הימים האחרונים · זמין דרך RSS · ציון 8/10"
+    },
+    {
+      "name": "מעריב",
+      "domain": "maariv.co.il",
+      "url": "https://maariv.co.il/",
+      "sampleUrl": "https://www.maariv.co.il/economy/israel/article-1397694",
+      "score": 6,
+      "totalCount": 11,
+      "relevantCount": 3,
+      "datedCount": 11,
+      "access": {
+        "rss": false,
+        "html": true
+      },
+      "verdict": "OBSERVE",
+      "reason": "3/11 פריטים רלוונטיים ב-30 הימים האחרונים · נגיש לגריפת HTML · ציון 6/10"
+    },
+    {
+      "name": "ניוזים",
+      "domain": "newzim.co.il",
+      "url": "https://newzim.co.il/",
+      "sampleUrl": "https://newzim.co.il/merkaz/?p",
+      "score": 6,
+      "totalCount": 2,
+      "relevantCount": 2,
+      "datedCount": 2,
+      "access": {
+        "rss": false,
+        "html": false
+      },
+      "verdict": "OBSERVE",
+      "reason": "2/2 פריטים רלוונטיים ב-30 הימים האחרונים · נגישות מוגבלת · ציון 6/10"
+    },
+    {
+      "name": "شبكة يافا الإخبارية",
+      "domain": "yaffaps.com",
+      "url": "https://yaffaps.com/",
+      "sampleUrl": "https://yaffaps.com/he/page-148816.html",
+      "score": 6,
+      "totalCount": 2,
+      "relevantCount": 1,
+      "datedCount": 2,
+      "access": {
+        "rss": true,
+        "rssUrl": "https://yaffaps.com/rss",
+        "html": true
+      },
+      "verdict": "OBSERVE",
+      "reason": "1/2 פריטים רלוונטיים ב-30 הימים האחרונים · זמין דרך RSS · ציון 6/10"
+    },
+    {
+      "name": "רדיו חיפה",
+      "domain": "1075.fm",
+      "url": "https://1075.fm/",
+      "sampleUrl": "https://1075.fm/item/230652",
+      "score": 6,
+      "totalCount": 1,
+      "relevantCount": 1,
+      "datedCount": 1,
+      "access": {
+        "rss": false,
+        "html": false
+      },
+      "verdict": "OBSERVE",
+      "reason": "1/1 פריטים רלוונטיים ב-30 הימים האחרונים · נגישות מוגבלת · ציון 6/10"
+    },
+    {
+      "name": "יבנה שלי",
+      "domain": "myavne.co.il",
+      "url": "https://myavne.co.il/",
+      "sampleUrl": "https://www.myavne.co.il/articles/%D7%94%D7%9E%D7%90%D7%91%D7%A7-%D7%A0%D7%92%D7%93-%D7%96%D7%99%D7%94%D7%95%D7%9D-%D7%94%D7%90%D7%95%D7%95%D7%99%D7%A8-%D7%91%D7%99%D7%91%D7%A0%D7%94-%D7%9E%D7%92%D7%99%D7%A2-%D7%9C%D7%A4%D7%AA%D7%97/",
+      "score": 6,
+      "totalCount": 1,
+      "relevantCount": 1,
+      "datedCount": 1,
+      "access": {
+        "rss": false,
+        "html": false
+      },
+      "verdict": "OBSERVE",
+      "reason": "1/1 פריטים רלוונטיים ב-30 הימים האחרונים · נגישות מוגבלת · ציון 6/10"
+    },
+    {
+      "name": "באר שבע נט",
+      "domain": "b7net.co.il",
+      "url": "https://b7net.co.il/",
+      "sampleUrl": "https://www.b7net.co.il/%D7%97%D7%93%D7%A9%D7%95%D7%AA/%D7%A2%D7%A9%D7%95%D7%A8-%D7%90%D7%97%D7%A8%D7%99-%D7%94%D7%A0%D7%A1-%D7%9E%D7%95%D7%9C-%D7%90%D7%99%D7%A0%D7%98%D7%A8-%D7%94%D7%A4%D7%95%D7%A2%D7%9C-%D7%91-%D7%A9-%D7%A4%D7%95%D7%92%D7%A9%D7%AA-%D7%94%D7%A2%D7%A8%D7%91-%D7%90%D7%AA-%D7%99%D7%95%D7%91%D7%A0%D7%98%D7%95%D7%A1-%D7%91%D7%91%D7%95%D7%A7%D7%A8%D7%A9%D7%98-816038",
+      "score": 5,
+      "totalCount": 2,
+      "relevantCount": 1,
+      "datedCount": 2,
+      "access": {
+        "rss": false,
+        "html": true
+      },
+      "verdict": "OBSERVE",
+      "reason": "1/2 פריטים רלוונטיים ב-30 הימים האחרונים · נגיש לגריפת HTML · ציון 5/10"
+    },
+    {
+      "name": "היום",
+      "domain": "israelhayom.co.il",
+      "url": "https://israelhayom.co.il/",
+      "sampleUrl": "https://www.israelhayom.co.il/you-may-find-interesting/article/22028092",
+      "score": 4,
+      "totalCount": 7,
+      "relevantCount": 1,
+      "datedCount": 7,
+      "access": {
+        "rss": false,
+        "html": false
+      },
+      "verdict": "OBSERVE",
+      "reason": "1/7 פריטים רלוונטיים ב-30 הימים האחרונים · נגישות מוגבלת · ציון 4/10"
+    },
+    {
+      "name": "זמן ישראל",
+      "domain": "zman.co.il",
+      "url": "https://zman.co.il/",
+      "sampleUrl": "https://www.zman.co.il/743498/",
+      "score": 4,
+      "totalCount": 2,
+      "relevantCount": 1,
+      "datedCount": 2,
+      "access": {
+        "rss": false,
+        "html": false
+      },
+      "verdict": "OBSERVE",
+      "reason": "1/2 פריטים רלוונטיים ב-30 הימים האחרונים · נגישות מוגבלת · ציון 4/10"
+    },
+    {
+      "name": "מקור ראשון",
+      "domain": "makorrishon.co.il",
+      "url": "https://makorrishon.co.il/",
+      "sampleUrl": "https://www.makorrishon.co.il/news/local/article/404026",
+      "score": 4,
+      "totalCount": 4,
+      "relevantCount": 1,
+      "datedCount": 4,
+      "access": {
+        "rss": false,
+        "html": false
+      },
+      "verdict": "OBSERVE",
+      "reason": "1/4 פריטים רלוונטיים ב-30 הימים האחרונים · נגישות מוגבלת · ציון 4/10"
+    },
+    {
+      "name": "PORT2PORT",
+      "domain": "port2port.co.il",
+      "url": "https://port2port.co.il/",
+      "sampleUrl": "https://www.port2port.co.il/article/%D7%AA%D7%A2%D7%A9%D7%99%D7%94-%D7%95%D7%A1%D7%97%D7%A8/%D7%AA%D7%A2%D7%A9%D7%99%D7%99%D7%94/%D7%9B%D7%9C%D7%9E%D7%95%D7%91%D7%99%D7%9C-%D7%97%D7%95%D7%A0%D7%9B%D7%AA-%D7%90%D7%AA-%D7%9E%D7%A4%D7%A2%D7%9C-%D7%9E%D7%99%D7%97%D7%96%D7%95%D7%A8-%D7%A1%D7%95%D7%9C%D7%9C%D7%95%D7%AA-%D7%94%D7%9C%D7%99%D7%AA%D7%99%D7%95%D7%9D-%D7%99%D7%95%D7%9F-%D7%94%D7%92%D7%93%D7%95%D7%9C-%D7%91%D7%9E%D7%96%D7%A8%D7%97-%D7%94%D7%AA%D7%99%D7%9B%D7%95%D7%9F/",
+      "score": 4,
+      "totalCount": 2,
+      "relevantCount": 1,
+      "datedCount": 2,
+      "access": {
+        "rss": false,
+        "html": false
+      },
+      "verdict": "OBSERVE",
+      "reason": "1/2 פריטים רלוונטיים ב-30 הימים האחרונים · נגישות מוגבלת · ציון 4/10"
+    },
+    {
+      "name": "כיף",
+      "domain": "keif.co.il",
+      "url": "https://keif.co.il/",
+      "sampleUrl": "https://keif.co.il/national-biodiversity-plan-2030-draft-public-comments/",
+      "score": 4,
+      "totalCount": 2,
+      "relevantCount": 1,
+      "datedCount": 2,
+      "access": {
+        "rss": false,
+        "html": false
+      },
+      "verdict": "OBSERVE",
+      "reason": "1/2 פריטים רלוונטיים ב-30 הימים האחרונים · נגישות מוגבלת · ציון 4/10"
+    }
+  ],
   "existing": [
     {
       "id": "google-news",
       "name": "Google News (חיפוש מילות מפתח)",
-      "scannedCount": 0,
-      "relevantArticles": 0,
-      "usefulCount": 0,
-      "irrelevantCount": 0,
-      "freshCount": 0,
-      "relevanceScore": 1,
-      "reliabilityScore": 1,
+      "scannedCount": 91,
+      "relevantArticles": 56,
+      "usefulCount": 56,
+      "irrelevantCount": 35,
+      "freshCount": 91,
+      "relevanceScore": 6,
+      "reliabilityScore": 8,
       "recommendation": "KEEP",
-      "notes": "0 שימושיים · 0 לא רלוונטיים · 0 טריים (30 ימים) · אמינות 1/10"
+      "notes": "56 שימושיים · 35 לא רלוונטיים · 91 טריים (30 ימים) · אמינות 8/10"
     },
     {
       "id": "infospot",
       "name": "Infospot",
       "scannedCount": 20,
-      "relevantArticles": 12,
-      "usefulCount": 12,
-      "irrelevantCount": 8,
+      "relevantArticles": 14,
+      "usefulCount": 14,
+      "irrelevantCount": 6,
       "freshCount": 20,
-      "relevanceScore": 6,
-      "reliabilityScore": 8,
+      "relevanceScore": 7,
+      "reliabilityScore": 9,
       "recommendation": "KEEP",
-      "notes": "12 שימושיים · 8 לא רלוונטיים · 20 טריים (30 ימים) · אמינות 8/10"
+      "notes": "14 שימושיים · 6 לא רלוונטיים · 20 טריים (30 ימים) · אמינות 9/10"
     },
     {
       "id": "zavit",
       "name": "זווית – סוכנות ידיעות למדע ולסביבה",
       "scannedCount": 100,
-      "relevantArticles": 30,
-      "usefulCount": 4,
-      "irrelevantCount": 70,
-      "freshCount": 13,
+      "relevantArticles": 29,
+      "usefulCount": 3,
+      "irrelevantCount": 71,
+      "freshCount": 15,
       "relevanceScore": 3,
       "reliabilityScore": 6,
       "recommendation": "KEEP",
-      "notes": "4 שימושיים · 70 לא רלוונטיים · 13 טריים (30 ימים) · אמינות 6/10"
+      "notes": "3 שימושיים · 71 לא רלוונטיים · 15 טריים (30 ימים) · אמינות 6/10"
     },
     {
       "id": "isees",
@@ -57,7 +368,14 @@
     }
   ],
   "approval": {
-    "add": [],
+    "add": [
+      "hayadan.org.il",
+      "ynet.co.il",
+      "calcalist.co.il",
+      "walla.co.il",
+      "haaretz.co.il",
+      "kikar.co.il"
+    ],
     "remove": [
       "isees"
     ]

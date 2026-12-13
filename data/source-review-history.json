@@ -2447,6 +2447,232 @@
       "recommendation": "REMOVE",
       "approvalStatus": "pending",
       "notes": "המקור לא הגיב בהרצה זו (כשל איסוף)."
+    },
+    {
+      "date": "2026-12-13",
+      "kind": "new",
+      "name": "Hayadan",
+      "url": "https://hayadan.org.il/",
+      "score": 8,
+      "recommendation": "ADD",
+      "approvalStatus": "pending",
+      "notes": "2/2 פריטים רלוונטיים ב-30 הימים האחרונים · זמין דרך RSS · ציון 8/10"
+    },
+    {
+      "date": "2026-12-13",
+      "kind": "new",
+      "name": "YNET",
+      "url": "https://ynet.co.il/",
+      "score": 7,
+      "recommendation": "ADD",
+      "approvalStatus": "pending",
+      "notes": "8/19 פריטים רלוונטיים ב-30 הימים האחרונים · נגיש לגריפת HTML · ציון 7/10"
+    },
+    {
+      "date": "2026-12-13",
+      "kind": "new",
+      "name": "כלכליסט",
+      "url": "https://calcalist.co.il/",
+      "score": 7,
+      "recommendation": "ADD",
+      "approvalStatus": "pending",
+      "notes": "4/9 פריטים רלוונטיים ב-30 הימים האחרונים · נגיש לגריפת HTML · ציון 7/10"
+    },
+    {
+      "date": "2026-12-13",
+      "kind": "new",
+      "name": "וואלה",
+      "url": "https://walla.co.il/",
+      "score": 7,
+      "recommendation": "ADD",
+      "approvalStatus": "pending",
+      "notes": "7/12 פריטים רלוונטיים ב-30 הימים האחרונים · נגיש לגריפת HTML · ציון 7/10"
+    },
+    {
+      "date": "2026-12-13",
+      "kind": "new",
+      "name": "הארץ",
+      "url": "https://haaretz.co.il/",
+      "score": 7,
+      "recommendation": "ADD",
+      "approvalStatus": "pending",
+      "notes": "4/8 פריטים רלוונטיים ב-30 הימים האחרונים · נגיש לגריפת HTML · ציון 7/10"
+    },
+    {
+      "date": "2026-12-13",
+      "kind": "new",
+      "name": "כיכר השבת",
+      "url": "https://kikar.co.il/",
+      "score": 7,
+      "recommendation": "ADD",
+      "approvalStatus": "pending",
+      "notes": "2/5 פריטים רלוונטיים ב-30 הימים האחרונים · זמין דרך RSS · ציון 7/10"
+    },
+    {
+      "date": "2026-12-13",
+      "kind": "new",
+      "name": "כאן נעים",
+      "url": "https://kanisrael.co.il/",
+      "score": 8,
+      "recommendation": "OBSERVE",
+      "approvalStatus": "pending",
+      "notes": "1/1 פריטים רלוונטיים ב-30 הימים האחרונים · זמין דרך RSS · ציון 8/10"
+    },
+    {
+      "date": "2026-12-13",
+      "kind": "new",
+      "name": "NWS חדשות חיפה והסביבה",
+      "url": "https://nws.report/",
+      "score": 8,
+      "recommendation": "OBSERVE",
+      "approvalStatus": "pending",
+      "notes": "1/1 פריטים רלוונטיים ב-30 הימים האחרונים · זמין דרך RSS · ציון 8/10"
+    },
+    {
+      "date": "2026-12-13",
+      "kind": "new",
+      "name": "מעריב",
+      "url": "https://maariv.co.il/",
+      "score": 6,
+      "recommendation": "OBSERVE",
+      "approvalStatus": "pending",
+      "notes": "3/11 פריטים רלוונטיים ב-30 הימים האחרונים · נגיש לגריפת HTML · ציון 6/10"
+    },
+    {
+      "date": "2026-12-13",
+      "kind": "new",
+      "name": "ניוזים",
+      "url": "https://newzim.co.il/",
+      "score": 6,
+      "recommendation": "OBSERVE",
+      "approvalStatus": "pending",
+      "notes": "2/2 פריטים רלוונטיים ב-30 הימים האחרונים · נגישות מוגבלת · ציון 6/10"
+    },
+    {
+      "date": "2026-12-13",
+      "kind": "new",
+      "name": "شبكة يافا الإخبارية",
+      "url": "https://yaffaps.com/",
+      "score": 6,
+      "recommendation": "OBSERVE",
+      "approvalStatus": "pending",
+      "notes": "1/2 פריטים רלוונטיים ב-30 הימים האחרונים · זמין דרך RSS · ציון 6/10"
+    },
+    {
+      "date": "2026-12-13",
+      "kind": "new",
+      "name": "רדיו חיפה",
+      "url": "https://1075.fm/",
+      "score": 6,
+      "recommendation": "OBSERVE",
+      "approvalStatus": "pending",
+      "notes": "1/1 פריטים רלוונטיים ב-30 הימים האחרונים · נגישות מוגבלת · ציון 6/10"
+    },
+    {
+      "date": "2026-12-13",
+      "kind": "new",
+      "name": "יבנה שלי",
+      "url": "https://myavne.co.il/",
+      "score": 6,
+      "recommendation": "OBSERVE",
+      "approvalStatus": "pending",
+      "notes": "1/1 פריטים רלוונטיים ב-30 הימים האחרונים · נגישות מוגבלת · ציון 6/10"
+    },
+    {
+      "date": "2026-12-13",
+      "kind": "new",
+      "name": "באר שבע נט",
+      "url": "https://b7net.co.il/",
+      "score": 5,
+      "recommendation": "OBSERVE",
+      "approvalStatus": "pending",
+      "notes": "1/2 פריטים רלוונטיים ב-30 הימים האחרונים · נגיש לגריפת HTML · ציון 5/10"
+    },
+    {
+      "date": "2026-12-13",
+      "kind": "new",
+      "name": "היום",
+      "url": "https://israelhayom.co.il/",
+      "score": 4,
+      "recommendation": "OBSERVE",
+      "approvalStatus": "pending",
+      "notes": "1/7 פריטים רלוונטיים ב-30 הימים האחרונים · נגישות מוגבלת · ציון 4/10"
+    },
+    {
+      "date": "2026-12-13",
+      "kind": "new",
+      "name": "זמן ישראל",
+      "url": "https://zman.co.il/",
+      "score": 4,
+      "recommendation": "OBSERVE",
+      "approvalStatus": "pending",
+      "notes": "1/2 פריטים רלוונטיים ב-30 הימים האחרונים · נגישות מוגבלת · ציון 4/10"
+    },
+    {
+      "date": "2026-12-13",
+      "kind": "new",
+      "name": "מקור ראשון",
+      "url": "https://makorrishon.co.il/",
+      "score": 4,
+      "recommendation": "OBSERVE",
+      "approvalStatus": "pending",
+      "notes": "1/4 פריטים רלוונטיים ב-30 הימים האחרונים · נגישות מוגבלת · ציון 4/10"
+    },
+    {
+      "date": "2026-12-13",
+      "kind": "new",
+      "name": "PORT2PORT",
+      "url": "https://port2port.co.il/",
+      "score": 4,
+      "recommendation": "OBSERVE",
+      "approvalStatus": "pending",
+      "notes": "1/2 פריטים רלוונטיים ב-30 הימים האחרונים · נגישות מוגבלת · ציון 4/10"
+    },
+    {
+      "date": "2026-12-13",
+      "kind": "new",
+      "name": "כיף",
+      "url": "https://keif.co.il/",
+      "score": 4,
+      "recommendation": "OBSERVE",
+      "approvalStatus": "pending",
+      "notes": "1/2 פריטים רלוונטיים ב-30 הימים האחרונים · נגישות מוגבלת · ציון 4/10"
+    },
+    {
+      "date": "2026-12-13",
+      "kind": "existing",
+      "name": "Google News (חיפוש מילות מפתח)",
+      "score": 8,
+      "recommendation": "KEEP",
+      "approvalStatus": "pending",
+      "notes": "56 שימושיים · 35 לא רלוונטיים · 91 טריים (30 ימים) · אמינות 8/10"
+    },
+    {
+      "date": "2026-12-13",
+      "kind": "existing",
+      "name": "Infospot",
+      "score": 9,
+      "recommendation": "KEEP",
+      "approvalStatus": "pending",
+      "notes": "14 שימושיים · 6 לא רלוונטיים · 20 טריים (30 ימים) · אמינות 9/10"
+    },
+    {
+      "date": "2026-12-13",
+      "kind": "existing",
+      "name": "זווית – סוכנות ידיעות למדע ולסביבה",
+      "score": 6,
+      "recommendation": "KEEP",
+      "approvalStatus": "pending",
+      "notes": "3 שימושיים · 71 לא רלוונטיים · 15 טריים (30 ימים) · אמינות 6/10"
+    },
+    {
+      "date": "2026-12-13",
+      "kind": "existing",
+      "name": "מגזין אקולוגיה וסביבה (ISEES)",
+      "score": 1,
+      "recommendation": "REMOVE",
+      "approvalStatus": "pending",
+      "notes": "המקור לא הגיב בהרצה זו (כשל איסוף)."
     }
   ]
 }

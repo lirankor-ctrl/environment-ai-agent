@@ -1,28 +1,85 @@
 [
   {
-    "title": "השלכת פסולת בניין בחולון: משאית נתפסה והוחרמה",
-    "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5UUThCbFp6S1kydkJac05iNHJtVWVQblZ0QUJEMXpqbEsyTnAzWHRtVWJ2RUtuV1dtd1JYcERJS2VzREVYa21vV1Z5TXN2R0NIV254S3pR?oc=5",
-    "source": "השקמה חולון (Google News)",
-    "publishedAt": "2026-11-29T10:33:26.000Z",
-    "summary": "השלכת פסולת בניין בחולון: משאית נתפסה והוחרמה  השקמה חולון",
-    "query": "פסולת בניין ישראל",
+    "title": "ממשבר הפסולת ועד חוק האקלים: המשימות של נעם תיבון במשרד להגנת הסביבה",
+    "url": "https://www.haaretz.co.il/nature/2026-12-13/ty-article-magazine/.premium/000001a2-4a59-df29-afbb-7fddbe2a0000",
+    "source": "הארץ (Google News)",
+    "publishedAt": "2026-12-13T04:00:00.000Z",
+    "summary": "ממשבר הפסולת ועד חוק האקלים: המשימות של נעם תיבון במשרד להגנת הסביבה  הארץ",
+    "query": "מחזור פסולת ישראל",
     "matchedKeywords": [
-      "פסולת",
-      "פסולת בניין"
+      "פסולת"
     ],
     "categories": [
       "ניהול פסולת"
     ],
     "importance": "High",
     "relevanceTier": "strong",
-    "fetchedAt": "2026-11-29T13:01:12.587Z"
+    "fetchedAt": "2026-12-13T18:53:42.898Z",
+    "imageUrl": "https://img.haarets.co.il/bs/000001a2-4a59-df29-afbb-7fddbe2a0000/07/a1/e1868a594debb8dce78db2d7c799/283134-2.jpg?precrop=2200,1279,x0,y93&width=1200&height=630&cmsprod",
+    "imageSource": "og:image"
   },
   {
-    "title": "המועצה הארצית תדון במדיניות חדשה לטיפול בפסולת בניין, כדי לספק את צרכי המדינה בשנת 2050",
-    "url": "https://magdilim.co.il/261120261120/",
-    "source": "מגדילים (Google News)",
-    "publishedAt": "2026-11-26T09:28:41.000Z",
-    "summary": "המועצה הארצית תדון במדיניות חדשה לטיפול בפסולת בניין, כדי לספק את צרכי המדינה בשנת 2050  מגדילים",
+    "title": "נושאי איכות הסביבה שעוגנו בהסכמים הקואליציוניים",
+    "url": "https://infospot.co.il/n/environmental_issues_coalition_agreements",
+    "source": "Infospot",
+    "publishedAt": "2026-12-10T00:00:00.000Z",
+    "summary": "חוק אקלים, הרפורמה במשק הפסולת, גיבוש תוכנית רב-שנתית למשק האנרגיה עם יעדי אנרגי מתחדשת, האצת יישום התוכנית למניעת שריפות פסולת ביו\"ש, החזרת המס על כלים חד-פעמיים מפלסטיק, ועוד",
+    "matchedKeywords": [
+      "פסולת",
+      "פלסטיק"
+    ],
+    "categories": [
+      "ניהול פסולת",
+      "מחזור פלסטיק"
+    ],
+    "importance": "High",
+    "relevanceTier": "strong",
+    "fetchedAt": "2026-12-13T18:53:43.661Z",
+    "imageUrl": "https://infospot.co.il/Content/UserFiles/Upload/333344444.png",
+    "imageSource": "article-img"
+  },
+  {
+    "title": "משבר הפסולת: המועצה הארצית לתכנון ולבנייה אישרה את תוכנית הפיתוח לשנת 2050",
+    "url": "https://infospot.co.il/n/Waste_Crisis",
+    "source": "Infospot",
+    "publishedAt": "2026-12-10T00:00:00.000Z",
+    "summary": "בין הצעדים: האצת תכנון מתקנים מתקדמים וקביעת יעדי תכנון לצד קידום הרחבת מטמנות והכשרת תאי הטמנה חדשים",
+    "matchedKeywords": [
+      "פסולת",
+      "הטמנה"
+    ],
+    "categories": [
+      "ניהול פסולת",
+      "חדשנות סביבתית"
+    ],
+    "importance": "High",
+    "relevanceTier": "strong",
+    "fetchedAt": "2026-12-13T18:53:43.661Z",
+    "imageUrl": "https://infospot.co.il/Content/UserFiles/Upload/333344444.png",
+    "imageSource": "article-img"
+  },
+  {
+    "title": "אזור התעשייה ברמלה הוכרז כנפגע זיהום אוויר",
+    "url": "https://infospot.co.il/n/Air_Pollution_in_Ramla",
+    "source": "Infospot",
+    "publishedAt": "2026-12-07T00:00:00.000Z",
+    "summary": "בגלל זיהום אבק הנובע מתנועת משאיות: השרה להגנ\"ס הכריזה על אזור התעשייה רמלה ב' אזור נפגע זיהום אוויר. מדובר בפעם השנייה בסה\"כ שהמשרד להגנ\"ס עושה שימוש בכלי החריג הזה בישראל",
+    "matchedKeywords": [],
+    "categories": [
+      "קיימות"
+    ],
+    "importance": "High",
+    "relevanceTier": "secondary",
+    "fetchedAt": "2026-12-13T18:53:43.661Z",
+    "imageUrl": "https://infospot.co.il/Content/UserFiles/Upload/333344444.png",
+    "imageSource": "article-img"
+  },
+  {
+    "title": "השלכת פסולת בניין בחולון: משאית נתפסה והוחרמה",
+    "url": "https://www.hashikma-holon.co.il/news/73933",
+    "source": "השקמה חולון (Google News)",
+    "publishedAt": "2026-11-29T10:33:26.000Z",
+    "summary": "השלכת פסולת בניין בחולון: משאית נתפסה והוחרמה  השקמה חולון",
     "query": "פסולת בניין ישראל",
     "matchedKeywords": [
       "פסולת",
@@ -122,89 +179,226 @@
     "imageSource": "og:image"
   },
   {
-    "title": "בגלל זיהום האוויר: 75 כלי רכב הורדו מהכביש",
-    "url": "https://www.kipa.co.il/%D7%97%D7%93%D7%A9%D7%95%D7%AA/1236255-0/",
-    "source": "כיפה (Google News)",
-    "publishedAt": "2026-11-12T20:04:42.000Z",
-    "summary": "בגלל זיהום האוויר: 75 כלי רכב הורדו מהכביש  כיפה",
-    "query": "זיהום סביבתי ישראל",
-    "matchedKeywords": [],
-    "categories": [
-      "קיימות"
-    ],
-    "importance": "High",
-    "relevanceTier": "secondary",
-    "fetchedAt": "2026-11-15T11:48:42.891Z",
-    "imageUrl": "https://www.kipa.co.il/userFiles/post_u344819_6af61b17e94fe_1794513687.jpg",
-    "imageSource": "og:image"
-  },
-  {
-    "title": "שריפות ומפגעי עשן וריח: צו מינהלי לתחנת מעבר פסולת בניין באזור בית שמש",
-    "url": "https://infospot.co.il/n/fire_waste_site",
-    "source": "Infospot",
-    "publishedAt": "2026-11-11T00:00:00.000Z",
-    "summary": "אחרי שפרצו במקום 2 שריפות בשבועיים, המשרד להגנ\"ס הורה למפעילי האתר לכבות את מוקדי הבעירה, לפנות את הפסולת ליעדים מורשים ולהגיש תחקיר",
+    "title": "יותר מ-100 ראשי רשויות לראשי המפלגות: התחייבו לתוכנית חירום לאומית לטיפול במשבר הפסולת ובשריפות הפסולת - פורטל יבנה שלי",
+    "url": "https://www.myavne.co.il/articles/%D7%99%D7%95%D7%AA%D7%A8-%D7%9E-100-%D7%A8%D7%90%D7%A9%D7%99-%D7%A8%D7%A9%D7%95%D7%99%D7%95%D7%AA-%D7%9C%D7%A8%D7%90%D7%A9%D7%99-%D7%94%D7%9E%D7%A4%D7%9C%D7%92%D7%95%D7%AA-%D7%94%D7%AA%D7%97%D7%99/",
+    "source": "MYavne (Google News)",
+    "publishedAt": "2026-12-09T22:14:52.000Z",
+    "summary": "יותר מ-100 ראשי רשויות לראשי המפלגות: התחייבו לתוכנית חירום לאומית לטיפול במשבר הפסולת ובשריפות הפסולת  פורטל יבנה שלי - MYavne",
+    "query": "טיפול בפסולת ישראל",
     "matchedKeywords": [
-      "פסולת",
-      "תחנת מעבר",
-      "פסולת בניין"
-    ],
-    "categories": [
-      "ניהול פסולת"
-    ],
-    "importance": "High",
-    "relevanceTier": "strong",
-    "fetchedAt": "2026-11-15T11:48:43.470Z",
-    "imageUrl": "https://infospot.co.il/Content/UserFiles/Upload/333344444.png",
-    "imageSource": "article-img"
-  },
-  {
-    "title": "מגמת הפחתת הפליטות מכלי רכב כבד ממשיכה. 20% מהרכבים הם בעלי הנעה חלופית",
-    "url": "https://infospot.co.il/n/heavy_duty_vehicle_emissions_decline",
-    "source": "Infospot",
-    "publishedAt": "2026-11-09T00:00:00.000Z",
-    "summary": "זיהום האוויר מ-54 ציי הרכב כבד הגדולים, המייצגים כרבע מכלי הרכב הכבדים בישראל, ממשיך להצטמצם, ובמקביל גדל שיעור כלי הרכב בהנעה חלופית. עם זאת, המעבר למשאיות מאופסות פליטה עדיין לא עומד ביעדים שנקבעו",
-    "matchedKeywords": [],
-    "categories": [
-      "קיימות"
-    ],
-    "importance": "High",
-    "relevanceTier": "secondary",
-    "fetchedAt": "2026-11-15T11:48:43.471Z",
-    "imageUrl": "https://infospot.co.il/Content/UserFiles/Upload/333344444.png",
-    "imageSource": "article-img"
-  },
-  {
-    "title": "אתר \"ברק\" לפסולת בניין ליד ג'למה ייפתח בסוף נובמבר וישרת את חיפה ורשויות המפרץ",
-    "url": "https://hkn.co.il/archives/213800",
-    "source": "HKN חיפה והקריות (Google News)",
-    "publishedAt": "2026-11-10T13:43:00.000Z",
-    "summary": "אתר \"ברק\" לפסולת בניין ליד ג'למה ייפתח בסוף נובמבר וישרת את חיפה ורשויות המפרץ  HKN חיפה והקריות",
-    "query": "פסולת בניין ישראל",
-    "matchedKeywords": [
-      "פסולת",
-      "פסולת בניין"
+      "פסולת"
     ],
     "categories": [
       "ניהול פסולת"
     ],
     "importance": "Medium",
     "relevanceTier": "strong",
-    "fetchedAt": "2026-11-15T11:48:42.891Z"
+    "fetchedAt": "2026-12-13T18:53:42.900Z"
   },
   {
-    "title": "מסתמן: נעם תיבון ימונה לשר להגנת הסביבה",
-    "url": "https://infospot.co.il/n/environmental_protection_minister_appointment",
-    "source": "Infospot",
-    "publishedAt": "2026-12-02T00:00:00.000Z",
-    "summary": "ח\"כ נעם תיבון ממפלגת \"יש עתיד\" מיועד להתמנות לשר להגנ\"ס, אם הממשלה בראשות גדי איזנקוט אכן תושבע. אילו נושאים עיקריים יהיו על סדר יומו?",
+    "title": "צעד משמעותי במאבק בזיהום: יבוטל ההיתר ל-7 חריגות בנזן בשנה?",
+    "url": "https://1075.fm/item/230652",
+    "source": "רדיו חיפה (Google News)",
+    "publishedAt": "2026-12-13T12:55:12.000Z",
+    "summary": "צעד משמעותי במאבק בזיהום: יבוטל ההיתר ל-7 חריגות בנזן בשנה?  רדיו חיפה",
+    "query": "זיהום סביבתי ישראל",
+    "matchedKeywords": [],
+    "categories": [
+      "קיימות"
+    ],
+    "importance": "Low",
+    "relevanceTier": "secondary",
+    "fetchedAt": "2026-12-13T18:53:42.900Z"
+  },
+  {
+    "title": "באמצעות מצלמות ורחפנים: אותר משליך פסולת הבניין בגבעת הצבר",
+    "url": "https://nessziona.net/%D7%97%D7%93%D7%A9%D7%95%D7%AA/%D7%91%D7%90%D7%9E%D7%A6%D7%A2%D7%95%D7%AA-%D7%9E%D7%A6%D7%9C%D7%9E%D7%95%D7%AA-%D7%95%D7%A8%D7%97%D7%A4%D7%A0%D7%99%D7%9D-%D7%90%D7%95%D7%AA%D7%A8-%D7%9E%D7%A9%D7%9C%D7%99%D7%9A-%D7%A4%D7%A1%D7%95%D7%9C%D7%AA-%D7%94%D7%91%D7%A0%D7%99%D7%99%D7%9F-%D7%91%D7%92%D7%91%D7%A2%D7%AA-%D7%94%D7%A6%D7%91%D7%A8-619058",
+    "source": "נס ציונה נט (Google News)",
+    "publishedAt": "2026-12-13T11:51:51.000Z",
+    "summary": "באמצעות מצלמות ורחפנים: אותר משליך פסולת הבניין בגבעת הצבר  נס ציונה נט",
+    "query": "פסולת בניין ישראל",
+    "matchedKeywords": [
+      "פסולת"
+    ],
+    "categories": [
+      "ניהול פסולת"
+    ],
+    "importance": "Low",
+    "relevanceTier": "strong",
+    "fetchedAt": "2026-12-13T18:53:42.900Z"
+  },
+  {
+    "title": "המשימה הלאומית של נעם תיבון: לשקם את הביטחון הסביבתי של ישראל",
+    "url": "https://www.walla.co.il/news/opinions/3879363",
+    "source": "וואלה (Google News)",
+    "publishedAt": "2026-12-13T11:51:20.000Z",
+    "summary": "המשימה הלאומית של נעם תיבון: לשקם את הביטחון הסביבתי של ישראל  וואלה",
+    "query": "זיהום סביבתי ישראל",
     "matchedKeywords": [],
     "categories": [
       "קיימות"
     ],
     "importance": "Low",
     "relevanceTier": "weak",
-    "fetchedAt": "2026-12-06T13:00:37.977Z"
+    "fetchedAt": "2026-12-13T18:53:42.900Z"
+  },
+  {
+    "title": "בגלל מפגעי הסביבה: מיליוני שקלים קוזזו מכספי הרשות הפלסטינית ב־2026",
+    "url": "https://www.makorrishon.co.il/news/local/article/404026",
+    "source": "מקור ראשון (Google News)",
+    "publishedAt": "2026-12-13T09:18:58.000Z",
+    "summary": "בגלל מפגעי הסביבה: מיליוני שקלים קוזזו מכספי הרשות הפלסטינית ב־2026  מקור ראשון",
+    "query": "טיפול בפסולת ישראל",
+    "matchedKeywords": [],
+    "categories": [
+      "קיימות"
+    ],
+    "importance": "Low",
+    "relevanceTier": "weak",
+    "fetchedAt": "2026-12-13T18:53:42.900Z"
+  },
+  {
+    "title": "את ההזדמנות הזו אסור לקבור: חייבים לעבור ממטמנה למיחזור והשבת אנרגיה",
+    "url": "https://www.ynet.co.il/environment-science/article/sj23anfxml",
+    "source": "YNET (Google News)",
+    "publishedAt": "2026-12-13T07:52:10.000Z",
+    "summary": "את ההזדמנות הזו אסור לקבור: חייבים לעבור ממטמנה למיחזור והשבת אנרגיה  YNET",
+    "query": "מחזור פסולת ישראל",
+    "matchedKeywords": [
+      "מיחזור"
+    ],
+    "categories": [
+      "מחזור"
+    ],
+    "importance": "Low",
+    "relevanceTier": "strong",
+    "fetchedAt": "2026-12-13T18:53:42.898Z"
+  },
+  {
+    "title": "מאות ילדים בטירת הכרמל אוספים פסולת אלקטרונית למיחזור במבצע חנוכה מיוחד - חי פה",
+    "url": "https://haipo.co.il/item/668408",
+    "source": "חדשות חיפה (Google News)",
+    "publishedAt": "2026-12-10T15:35:18.000Z",
+    "summary": "מאות ילדים בטירת הכרמל אוספים פסולת אלקטרונית למיחזור במבצע חנוכה מיוחד  חי פה - חדשות חיפה",
+    "query": "מיחזור פסולת ישראל",
+    "matchedKeywords": [
+      "מיחזור",
+      "פסולת",
+      "פסולת אלקטרונית"
+    ],
+    "categories": [
+      "מחזור",
+      "ניהול פסולת",
+      "פסולת אלקטרונית"
+    ],
+    "importance": "Low",
+    "relevanceTier": "strong",
+    "fetchedAt": "2026-12-13T18:53:42.898Z"
+  },
+  {
+    "title": "חג’אווי: ישראל משתמשת בסביבה כאמצעי להפעלת לחץ פוליטי ומכשילה את פיתוח ענף הפסולת המוצקה -",
+    "url": "https://yaffaps.com/he/page-148816.html",
+    "source": "شبكة يافا الإخبارية (Google News)",
+    "publishedAt": "2026-12-10T13:42:33.000Z",
+    "summary": "חג’אווי: ישראל משתמשת בסביבה כאמצעי להפעלת לחץ פוליטי ומכשילה את פיתוח ענף הפסולת המוצקה -  شبكة يافا الإخبارية",
+    "query": "הטמנה פסולת ישראל",
+    "matchedKeywords": [
+      "פסולת"
+    ],
+    "categories": [
+      "ניהול פסולת",
+      "חדשנות סביבתית"
+    ],
+    "importance": "Low",
+    "relevanceTier": "strong",
+    "fetchedAt": "2026-12-13T18:53:42.900Z"
+  },
+  {
+    "title": "תקציב האשכולות לאיסוף פסולת גדל, היישובים הערביים מתקשים להיכלל בהם",
+    "url": "https://www.haaretz.co.il/opinions/zafrir/2026-12-09/ty-article-opinion/.premium/000001a2-5a80-dae2-a9af-7eea7a640000",
+    "source": "הארץ (Google News)",
+    "publishedAt": "2026-12-09T18:00:00.000Z",
+    "summary": "תקציב האשכולות לאיסוף פסולת גדל, היישובים הערביים מתקשים להיכלל בהם  הארץ",
+    "query": "טיפול בפסולת ישראל",
+    "matchedKeywords": [
+      "פסולת"
+    ],
+    "categories": [
+      "ניהול פסולת"
+    ],
+    "importance": "Low",
+    "relevanceTier": "strong",
+    "fetchedAt": "2026-12-13T18:53:42.900Z"
+  },
+  {
+    "title": "מפעל מיחזור סוללות הרכב הגדול במזרח התיכון נחנך בנגב",
+    "url": "https://www.walla.co.il/sheva/south-business/383965316",
+    "source": "וואלה (Google News)",
+    "publishedAt": "2026-12-09T12:17:20.000Z",
+    "summary": "מפעל מיחזור סוללות הרכב הגדול במזרח התיכון נחנך בנגב  וואלה",
+    "query": "כלכלה מעגלית ישראל",
+    "matchedKeywords": [
+      "מיחזור"
+    ],
+    "categories": [
+      "מחזור",
+      "פסולת אלקטרונית"
+    ],
+    "importance": "Low",
+    "relevanceTier": "strong",
+    "fetchedAt": "2026-12-13T18:53:42.899Z"
+  },
+  {
+    "title": "למה כל כך קשה לנו להיפרד? התשובה טמונה במיחזור",
+    "url": "https://www.israelhayom.co.il/you-may-find-interesting/article/22028092",
+    "source": "היום (Google News)",
+    "publishedAt": "2026-12-09T11:05:31.000Z",
+    "summary": "למה כל כך קשה לנו להיפרד? התשובה טמונה במיחזור  היום",
+    "query": "פסולת אלקטרונית ישראל",
+    "matchedKeywords": [
+      "מיחזור"
+    ],
+    "categories": [
+      "מחזור"
+    ],
+    "importance": "Low",
+    "relevanceTier": "strong",
+    "fetchedAt": "2026-12-13T18:53:42.899Z"
+  },
+  {
+    "title": "כלמוביל נכנסת לשוק מיחזור הסוללות עם מפעל ב-100 מיליון שקל",
+    "url": "https://www.bizportal.co.il/energy/news/article/20052114",
+    "source": "ביזפורטל (Google News)",
+    "publishedAt": "2026-12-08T09:00:00.000Z",
+    "summary": "כלמוביל נכנסת לשוק מיחזור הסוללות עם מפעל ב-100 מיליון שקל  ביזפורטל",
+    "query": "מפעל מחזור ישראל",
+    "matchedKeywords": [
+      "מיחזור"
+    ],
+    "categories": [
+      "מחזור",
+      "פסולת אלקטרונית"
+    ],
+    "importance": "Low",
+    "relevanceTier": "strong",
+    "fetchedAt": "2026-12-13T18:53:42.899Z"
+  },
+  {
+    "title": "פינוי פסולת: למה ההצעה הזולה ביותר עלולה לעלות לכם הכי הרבה",
+    "url": "https://www.maariv.co.il/economy/consumerism/article-1396262",
+    "source": "מעריב (Google News)",
+    "publishedAt": "2026-12-07T13:38:50.000Z",
+    "summary": "פינוי פסולת: למה ההצעה הזולה ביותר עלולה לעלות לכם הכי הרבה  מעריב",
+    "query": "טיפול בפסולת ישראל",
+    "matchedKeywords": [
+      "פסולת"
+    ],
+    "categories": [
+      "ניהול פסולת"
+    ],
+    "importance": "Low",
+    "relevanceTier": "strong",
+    "fetchedAt": "2026-12-13T18:53:42.900Z"
   },
   {
     "title": "מפל\"ס: פורסמו עדכונים לחישוב פליטות",
@@ -380,116 +574,5 @@
     "importance": "Low",
     "relevanceTier": "secondary",
     "fetchedAt": "2026-11-22T12:20:50.468Z"
-  },
-  {
-    "title": "אילת ממחזרת, אבל הטמנת הפסולת ממשיכה לגדול",
-    "url": "https://yomyom.net/article.asp?id",
-    "source": "יום יום באילת (Google News)",
-    "publishedAt": "2026-11-12T15:44:00.000Z",
-    "summary": "אילת ממחזרת, אבל הטמנת הפסולת ממשיכה לגדול  יום יום באילת",
-    "query": "הטמנה פסולת ישראל",
-    "matchedKeywords": [
-      "פסולת"
-    ],
-    "categories": [
-      "ניהול פסולת"
-    ],
-    "importance": "Low",
-    "relevanceTier": "strong",
-    "fetchedAt": "2026-11-15T11:48:42.891Z"
-  },
-  {
-    "title": "כשתחרות בין חברות פוגשת את הסביבה: מתי כדאי לאפשר להן לשתף פעולה?",
-    "url": "https://www.haaretz.co.il/blogs/roibetlevi/2026-11-12/ty-article/000001a1-bad2-d146-ada9-faffaa650000",
-    "source": "הארץ (Google News)",
-    "publishedAt": "2026-11-12T08:00:00.000Z",
-    "summary": "כשתחרות בין חברות פוגשת את הסביבה: מתי כדאי לאפשר להן לשתף פעולה?  הארץ",
-    "query": "פסולת פלסטיק ישראל",
-    "matchedKeywords": [],
-    "categories": [
-      "קיימות"
-    ],
-    "importance": "Low",
-    "relevanceTier": "weak",
-    "fetchedAt": "2026-11-15T11:48:42.891Z"
-  },
-  {
-    "title": "קבוצת גדות מרחיבה את פעילות המיחזור בישראל",
-    "url": "https://www.port2port.co.il/article/%D7%AA%D7%A2%D7%A9%D7%99%D7%94-%D7%95%D7%A1%D7%97%D7%A8/%D7%AA%D7%A2%D7%A9%D7%99%D7%99%D7%94/%D7%A7%D7%91%D7%95%D7%A6%D7%AA-%D7%92%D7%93%D7%95%D7%AA-%D7%9E%D7%A8%D7%97%D7%99%D7%91%D7%94-%D7%90%D7%AA-%D7%A4%D7%A2%D7%99%D7%9C%D7%95%D7%AA-%D7%94%D7%9E%D7%99%D7%97%D7%96%D7%95%D7%A8-%D7%91%D7%99%D7%A9%D7%A8%D7%90%D7%9C/",
-    "source": "PORT2PORT (Google News)",
-    "publishedAt": "2026-11-12T07:16:01.000Z",
-    "summary": "קבוצת גדות מרחיבה את פעילות המיחזור בישראל  PORT2PORT",
-    "query": "מיחזור פסולת ישראל",
-    "matchedKeywords": [
-      "מיחזור"
-    ],
-    "categories": [
-      "מחזור"
-    ],
-    "importance": "Low",
-    "relevanceTier": "strong",
-    "fetchedAt": "2026-11-15T11:48:42.891Z"
-  },
-  {
-    "title": "נתוני הלמ\"ס: רק 9.4% מהפסולת באשדוד מועברת למיחזור ולהשבה - הרבה מתחת לממוצע הארצי",
-    "url": "https://ashdodnet.com/mobile/%D7%97%D7%93%D7%A9%D7%95%D7%AA-%D7%90%D7%A9%D7%93%D7%95%D7%93/%D7%A0%D7%AA%D7%95%D7%A0%D7%99-%D7%94%D7%9C%D7%9E-%D7%A1-%D7%A8%D7%A7-9-4-%D7%9E%D7%94%D7%A4%D7%A1%D7%95%D7%9C%D7%AA-%D7%91%D7%90%D7%A9%D7%93%D7%95%D7%93-%D7%9E%D7%95%D7%A2%D7%91%D7%A8%D7%AA-%D7%9C%D7%9E%D7%99%D7%97%D7%96%D7%95%D7%A8-%D7%95%D7%9C%D7%94%D7%A9%D7%91%D7%94-%D7%94%D7%A8%D7%91%D7%94-%D7%9E%D7%AA%D7%97%D7%AA-%D7%9C%D7%9E%D7%9E%D7%95%D7%A6%D7%A2-%D7%94%D7%90%D7%A8%D7%A6%D7%99-811282",
-    "source": "אשדוד נט (Google News)",
-    "publishedAt": "2026-11-12T06:37:39.000Z",
-    "summary": "נתוני הלמ\"ס: רק 9.4% מהפסולת באשדוד מועברת למיחזור ולהשבה - הרבה מתחת לממוצע הארצי  אשדוד נט",
-    "query": "מיחזור פסולת ישראל",
-    "matchedKeywords": [
-      "מיחזור",
-      "פסולת"
-    ],
-    "categories": [
-      "מחזור",
-      "ניהול פסולת"
-    ],
-    "importance": "Low",
-    "relevanceTier": "strong",
-    "fetchedAt": "2026-11-15T11:48:42.891Z"
-  },
-  {
-    "title": "בים: ישראל, יוון וקפריסין מתרגלות אסון סביבתי",
-    "url": "https://www.emess.co.il/radio/1960066",
-    "source": "אמס (Google News)",
-    "publishedAt": "2026-11-11T09:30:53.000Z",
-    "summary": "בים: ישראל, יוון וקפריסין מתרגלות אסון סביבתי  אמס",
-    "query": "זיהום סביבתי ישראל",
-    "matchedKeywords": [],
-    "categories": [
-      "קיימות"
-    ],
-    "importance": "Low",
-    "relevanceTier": "weak",
-    "fetchedAt": "2026-11-15T11:48:42.891Z"
-  },
-  {
-    "title": "זיהום הבנזן במפרץ חיפה: הנזק הכלכלי לבזן מהשבתת העבודות - כחצי מיליון $ ביום",
-    "url": "https://infospot.co.il/n/half_a_million_dollar",
-    "source": "Infospot",
-    "publishedAt": "2026-11-11T00:00:00.000Z",
-    "summary": "העבודות במפעל גדיב, שהופסקו בעקבות דרישת המשרד להגנ\"ס, לאחר זיהום הבנזן החריג במפרץ חיפה, מושבתות במצטבר כבר כ-3 שבועות ומסבות לבזן נזק שעשוי להגיע לעשרות מיליוני ₪. החברה שוקלת פנייה לבית המשפט",
-    "matchedKeywords": [],
-    "categories": [
-      "חברות סביבה ישראליות"
-    ],
-    "importance": "Low",
-    "relevanceTier": "secondary",
-    "fetchedAt": "2026-11-15T11:48:43.471Z"
-  },
-  {
-    "title": "איך למנוע הצפות בדרך טבעית?",
-    "url": "https://www.zavit.org.il/%d7%90%d7%99%d7%9a-%d7%9c%d7%9e%d7%a0%d7%95%d7%a2-%d7%94%d7%a6%d7%a4%d7%95%d7%aa-%d7%91%d7%93%d7%a8%d7%9a-%d7%98%d7%91%d7%a2%d7%99%d7%aa/",
-    "source": "זווית – סוכנות ידיעות למדע ולסביבה",
-    "publishedAt": "2026-11-08T09:42:38.000Z",
-    "summary": "ככל שאירועי הגשם הקיצוניים נעשים תכופים יותר, המערכות הטבעיות שמסוגלות לווסת שיטפונות דווקא מצטמצמות. במקום להסתמך רק על פתרונות הנדסיים, על ישראל להכיר בבתי גידול אקווטיים כתשתית חיונית להסתגלות לשינוי האקלים. דעה ..",
-    "matchedKeywords": [],
-    "categories": [
-      "קיימות"
-    ],
-    "importance": "Low",
-    "relevanceTier": "weak",
-    "fetchedAt": "2026-11-08T11:06:47.226Z"
   }
 ]
